@@ -1,0 +1,34 @@
+# Elisa
+
+> Elisa is a secure AI agent platform for companies: an AI agent orchestrator that turns a company's know-how into shared skills that act on its systems, with the permissions, approvals and audit trail the company decides. It runs on the company's servers (Docker or Kubernetes) or in a dedicated instance hosted in France, with a cloud AI model or one the company hosts.
+
+- Skills and knowledge live in the company's own Git repository; every change goes through a merge request and belongs to the company.
+- Roles grant skills and action classes; sensitive actions wait for an approver other than the requester.
+- Credentials come from a vault into the call's sandbox, never into the prompt; skills reach only the hosts they declare.
+- Conversations can be anonymized: the model reads placeholders instead of names, e-mail addresses and numbers.
+- Every tool call is recorded in an audit trail, exportable to a SIEM.
+- Channels: web app, Slack, Microsoft Teams, a public API, Elisa Desktop (voice, macOS and Raspberry Pi) and Elisa for Chrome.
+- A document library keeps company and personal documents, searchable by content and metadata, with Google Drive, SharePoint and OneDrive sources.
+- Interface in English and French; replies in English, French, German, Spanish, Italian, Portuguese or Dutch.
+
+## Pages (English)
+
+- [Home](https://www.elisa-agent.com/): what Elisa is and what it changes for a company
+- [How Elisa works](https://www.elisa-agent.com/product.html): one request through identity, permissions, approvals, credentials, sandbox, masking and audit
+- [Security](https://www.elisa-agent.com/security.html): the security model and its controls
+- [Deployment](https://www.elisa-agent.com/deployment.html): self-hosted, Kubernetes or hosted in France; models; integration status
+- [Why Elisa](https://www.elisa-agent.com/compare.html): what sets Elisa apart
+- [Solutions](https://www.elisa-agent.com/solutions.html): use cases by team
+- [Offers](https://www.elisa-agent.com/offers.html): prices per user and hosting
+- [Contact](https://www.elisa-agent.com/contact.html)
+
+## Pages (français)
+
+- [Accueil](https://www.elisa-agent.com/fr/)
+- [Fonctionnement](https://www.elisa-agent.com/fr/produit.html)
+- [Sécurité](https://www.elisa-agent.com/fr/securite.html)
+- [Déploiement](https://www.elisa-agent.com/fr/deploiement.html)
+- [Pourquoi Elisa](https://www.elisa-agent.com/fr/comparatif.html)
+- [Solutions](https://www.elisa-agent.com/fr/solutions.html)
+- [Offres](https://www.elisa-agent.com/fr/offres.html)
+- [Contact](https://www.elisa-agent.com/fr/contact.html)

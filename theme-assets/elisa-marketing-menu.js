@@ -256,7 +256,37 @@
     fromNumber();
   }
 
+  // Hero run: the CSS animation plays once on load. Replay swaps the run for
+  // a fresh copy, which restarts every animation in it; the button appears
+  // once the run is over, and never when the visitor asks for less motion.
+  var RUN_MS = 8600;
+  function wireReplay() {
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    var runs = document.querySelectorAll(".viz-live .lr");
+    Array.prototype.forEach.call(runs, function (run) {
+      function arm(node) {
+        var button = node.querySelector("[data-replay]");
+        if (!button) return;
+        setTimeout(function () {
+          button.hidden = false;
+        }, RUN_MS);
+        button.addEventListener("click", function () {
+          var fresh = node.cloneNode(true);
+          var b = fresh.querySelector("[data-replay]");
+          if (b) b.hidden = true;
+          node.parentNode.replaceChild(fresh, node);
+          arm(fresh);
+          var again = fresh.querySelector("[data-replay]");
+          if (again) setTimeout(function () { again.focus(); }, RUN_MS + 50);
+        });
+      }
+      arm(run);
+    });
+  }
+
   function start() {
+    wireReplay();
     wireTopic();
     wireTheme();
     wireNav();
