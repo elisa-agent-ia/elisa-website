@@ -351,7 +351,53 @@ elisa:
 
 </section>
 
-<section>
+<section id="bibliotheque">
+
+<div class="split">
+
+<div class="copy">
+
+<p class="eyebrow">Bibliothèque de documents</p>
+
+<h2>Vos documents, retrouvés par ce qu'ils disent.</h2>
+<p>Contrats, factures, relevés, rapports&nbsp;: ce que les personnes confient à Elisa est conservé au-delà de la conversation, dans des espaces personnels et partagés. Elisa retrouve un document par son contenu et ses informations, lit le passage dont la question a besoin et cite chaque document avec un lien.</p>
+<div class="checklist">
+
+<ul>
+<li><strong>Gardé aujourd'hui, retrouvé dans six mois.</strong> «&nbsp;Garde-le&nbsp;» sur une pièce jointe ou un fichier produit par Elisa l'enregistre dans la bibliothèque. Son texte, son type, sa date, ses parties et ses montants sont lus en arrière-plan, à partir des données de facture électronique quand le PDF en contient (Factur-X, ZUGFeRD, XRechnung, UBL, CII).</li>
+<li><strong>Des réponses sur de nombreux documents.</strong> «&nbsp;Combien avons-nous payé à Larkspur Supplies en 2026 ?&nbsp;»&nbsp;: Elisa filtre les factures par fournisseur et par année, additionne les montants et donne le lien de chaque facture.</li>
+<li><strong>La recherche dans vos langues.</strong> 18 langues, plus le chinois, le japonais et le coréen, avec des filtres par type, partie, date et dossier. La page Documents présente les dossiers, la recherche, l'ajout de fichiers, les versions et le téléchargement.</li>
+<li><strong>Vos espaces de fichiers, avec leurs droits.</strong> Google Drive†, SharePoint et OneDrive† ou un dossier partagé se synchronisent dans des espaces en lecture seule. Chaque document garde les droits qu'il a dans la source, vérifiés de nouveau avant qu'Elisa ne le lise.</li>
+<li><strong>Les rôles décident de chaque rayon.</strong> Les espaces partagés sont décidés dans votre dépôt, par une merge request ; les rôles accordent qui lit et qui écrit. Un espace personnel n'appartient qu'à son propriétaire.</li>
+<li><strong>Chiffré et tracé.</strong> Les originaux et leurs textes sont chiffrés par espace, chaque lecture d'un original est enregistrée, et vos règles de conservation s'appliquent aux anciennes versions et aux documents supprimés.</li>
+</ul>
+</div>
+
+</div>
+
+<div class="code" data-file="policies/library.yaml">
+
+<pre><code class="language-yaml"># policies/library.yaml
+spaces:
+  company:
+    title: Documents de l'entreprise
+  finance:
+    title: Finance
+</code></pre>
+<pre><code class="language-yaml"># policies/roles.yaml
+roles:
+  finance:
+    library:
+      read: [company, finance, source-drive]
+      write: [finance, personal]
+</code></pre>
+</div>
+
+</div>
+
+</section>
+
+<section class="alt">
 
 <div class="head">
 
@@ -434,7 +480,7 @@ elisa:
 
 </section>
 
-<section class="alt">
+<section>
 
 <div class="split">
 
@@ -463,7 +509,7 @@ elisa:
 
 </section>
 
-<section id="applications">
+<section class="alt" id="applications">
 
 <div class="split">
 
@@ -502,7 +548,7 @@ roles:
 
 </section>
 
-<section class="alt" id="voix">
+<section id="voix">
 
 <div class="head">
 
@@ -519,7 +565,31 @@ roles:
 <li><strong>Dans la langue parlée.</strong> Anglais, français, allemand, espagnol, italien, portugais ou néerlandais, message par message.</li>
 <li><strong>Validez à la voix.</strong> Les validations qui attendent la personne se décident depuis Elisa Desktop, avec un jeton dédié créé en un clic dans la page Jetons.</li>
 <li><strong>Vos fichiers, avec votre accord.</strong> «&nbsp;Trouve le bail que j'ai signé en mars&nbsp;»&nbsp;: Elisa cherche, liste et lit les fichiers de l'ordinateur, uniquement dans les dossiers autorisés dans Elisa Desktop, et seulement pour les messages envoyés depuis cet ordinateur.</li>
+<li><strong>«&nbsp;Résume cette page.&nbsp;»</strong> Sur un Mac, Elisa peut voir l'adresse et le titre de la page ouverte dans le navigateur, et la lit lorsqu'elle est publique. La personne l'active dans les réglages d'Elisa Desktop.</li>
 <li><strong>Gouverné comme le reste.</strong> Inactif tant que vous ne l'activez pas ; ensuite, les rôles décident qui peut l'utiliser (classe d'action <code>device-read</code>), et chaque appel apparaît dans l'activité de la conversation, enregistré chiffré.</li>
+</ul>
+</div>
+
+</section>
+
+<section class="alt" id="chrome">
+
+<div class="head">
+
+<p class="eyebrow">Elisa pour Chrome</p>
+
+<h2>Elisa travaille dans les applications web où vous êtes connecté.</h2>
+<p>Elisa pour Chrome est une extension de navigateur, avec une discussion dans le panneau latéral, reliée à votre Elisa par le jeton personnel de la personne. «&nbsp;Résume cette affaire dans le CRM&nbsp;», «&nbsp;remplis ce formulaire fournisseur à partir du devis&nbsp;»&nbsp;: Elisa lit la page, clique, saisit et choisit, dans les onglets de la personne, connecté avec son compte.</p>
+</div>
+
+<div class="checklist">
+
+<ul>
+<li><strong>Aucun mot de passe sur le serveur.</strong> Les sessions restent dans le navigateur de la personne&nbsp;: Elisa ne reçoit jamais ses cookies ni ses identifiants pour ces sites.</li>
+<li><strong>La personne voit chaque étape.</strong> Avant une action qui engage (envoyer, payer, publier, supprimer, soumettre un formulaire), l'extension montre ce qu'elle va faire et demande. Chacun choisit quand elle demande, et un bouton Arrêter interrompt l'exécution.</li>
+<li><strong>Les sites sensibles restent hors de portée.</strong> Une liste de blocage modifiable couvre les gestionnaires de mots de passe, la sécurité des comptes, les banques, les portails des impôts et de santé ; les pages d'Elisa elle-même sont toujours bloquées, pour qu'elle ne puisse jamais valider ses propres demandes. Les champs de mot de passe, de carte bancaire et de code à usage unique ne sont jamais lus ni remplis.</li>
+<li><strong>Gouverné comme le reste.</strong> Les rôles accordent la lecture des pages (<code>browser-read</code>) et l'action sur elles (<code>browser-act</code>) ; aucun rôle ne les a par défaut. Une page lue compte comme un contenu non fiable, vos règles de validation s'appliquent toujours, et chaque étape apparaît dans l'activité de la conversation, jamais le texte saisi.</li>
+<li><strong>Rien pour nous.</strong> Ce que lit l'extension ne va qu'à votre serveur Elisa, et l'éditeur ne reçoit ni données, ni statistiques, ni télémétrie. <a href="/fr/confidentialite-chrome.html">Politique de confidentialité</a></li>
 </ul>
 </div>
 

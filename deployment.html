@@ -74,7 +74,7 @@
 <p class="tag accent">For larger companies</p>
 
 <h3>Kubernetes</h3>
-<p>A Helm chart with several replicas, worker pods, a migration job, non-root read-only pods, and skill sandboxes in pods of their own, isolated by gVisor† where your cluster offers it. Works with GitOps tools such as Argo CD and Flux: our hosted instances are run that way.</p>
+<p>A Helm chart with several replicas, worker pods, a migration job, non-root read-only pods, and skill sandboxes in pods of their own, isolated by gVisor† where your cluster offers it. Works with GitOps tools such as Argo CD and Flux: our hosted instances are run that way. A step-by-step guide takes your platform team from the cluster's prerequisites to operations, on a managed cluster or one you run yourself.</p>
 </div>
 
 <div class="option">
@@ -98,7 +98,7 @@
 <p class="eyebrow">Integration status</p>
 
 <h2>Every integration, validated on your systems.</h2>
-<p>Status at release 0.1.30. Integrations marked “Validated during setup” are validated on your own systems while we set Elisa up, before anyone depends on them.</p>
+<p>Status at release 0.1.50. Integrations marked “Validated during setup” are validated on your own systems while we set Elisa up, before anyone depends on them.</p>
 </div>
 
 <div class="compare plain">
@@ -159,6 +159,11 @@
 <tr>
 <td>Mail and calendar</td>
 <td>Microsoft (delegated access)</td>
+<td><span class="tag">Validated during setup†</span></td>
+</tr>
+<tr>
+<td>Document sources</td>
+<td>Google Drive, SharePoint and OneDrive, a mounted folder</td>
 <td><span class="tag">Validated during setup†</span></td>
 </tr>
 <tr>
@@ -296,7 +301,7 @@ ELISA_MODELS__DEFAULT__MODEL=gpt-oss-120b
 <ul>
 <li>Database: PostgreSQL (SQLite for trials). Files: a local or shared volume, or object storage (S3-compatible, Google Cloud Storage†, Azure Blob Storage†).</li>
 <li>Encrypted at rest by default: conversations in the database and files on the volume or in the bucket are ciphertext under a store key that stays on your servers. Keep an offline copy of that key apart from your backups, like any master key.</li>
-<li>Self-hosted: everything stays in your network, except the outbound paths you configure (model provider, web search, the hosts your skills declare; the full list is on the Security page).</li>
+<li>Self-hosted: everything stays in your network, except the outbound paths you configure (model provider, the web pages people ask Elisa to read, the hosts your skills declare; the full list is on the Security page).</li>
 <li>Hosted by us: in France, with OVHcloud, dedicated instance, under a data processing agreement.</li>
 <li>Air-gapped: load the images offline and run with a model you host; upgrades come from a mirror of the Elisa registry inside your network.</li>
 </ul>

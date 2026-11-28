@@ -351,7 +351,53 @@ elisa:
 
 </section>
 
-<section>
+<section id="library">
+
+<div class="split">
+
+<div class="copy">
+
+<p class="eyebrow">Document library</p>
+
+<h2>Your documents, found by what they say.</h2>
+<p>Contracts, invoices, statements, reports: what people give Elisa is kept beyond the conversation, in personal and shared spaces. Elisa finds a document by its content and its details, reads the part a question needs, and cites each document with a link.</p>
+<div class="checklist">
+
+<ul>
+<li><strong>Keep it, find it months later.</strong> “Keep it” on an attachment or a file Elisa made saves it to the library. Its text, type, date, parties and amounts are read in the background, from the electronic invoice data when the PDF carries it (Factur-X, ZUGFeRD, XRechnung, UBL, CII).</li>
+<li><strong>Answers across many documents.</strong> “How much did we pay Larkspur Supplies in 2026?”: Elisa filters the invoices by supplier and year, adds up the amounts and links each invoice.</li>
+<li><strong>Search in your languages.</strong> 18 languages plus Chinese, Japanese and Korean, with filters by type, party, date and folder. The Documents page shows the folders, the search, uploads, versions and downloads.</li>
+<li><strong>Your drives, with their permissions.</strong> Google Drive†, SharePoint and OneDrive† or a shared folder sync into read-only spaces. Each document keeps the permissions it has in the source, checked again before Elisa reads it.</li>
+<li><strong>Roles decide each shelf.</strong> Which shared spaces exist is decided in your repository, through a merge request; roles grant who reads and who writes. A personal space belongs to its owner alone.</li>
+<li><strong>Encrypted and audited.</strong> Originals and texts are encrypted per space, every read of an original is recorded, and your retention rules apply to old versions and deleted documents.</li>
+</ul>
+</div>
+
+</div>
+
+<div class="code" data-file="policies/library.yaml">
+
+<pre><code class="language-yaml"># policies/library.yaml
+spaces:
+  company:
+    title: Company documents
+  finance:
+    title: Finance
+</code></pre>
+<pre><code class="language-yaml"># policies/roles.yaml
+roles:
+  finance:
+    library:
+      read: [company, finance, source-drive]
+      write: [finance, personal]
+</code></pre>
+</div>
+
+</div>
+
+</section>
+
+<section class="alt">
 
 <div class="head">
 
@@ -434,7 +480,7 @@ elisa:
 
 </section>
 
-<section class="alt">
+<section>
 
 <div class="split">
 
@@ -463,7 +509,7 @@ elisa:
 
 </section>
 
-<section id="apps">
+<section class="alt" id="apps">
 
 <div class="split">
 
@@ -502,7 +548,7 @@ roles:
 
 </section>
 
-<section class="alt" id="voice">
+<section id="voice">
 
 <div class="head">
 
@@ -519,7 +565,31 @@ roles:
 <li><strong>In the language spoken.</strong> English, French, German, Spanish, Italian, Portuguese or Dutch, message by message.</li>
 <li><strong>Approve by voice.</strong> Approvals waiting for the person are decided from Elisa Desktop, with a dedicated token created in one click on the Tokens page.</li>
 <li><strong>Your files, with your consent.</strong> “Find the lease I signed in March”: Elisa searches, lists and reads files on the computer, only in the folders allowed in Elisa Desktop, and only for messages sent from that computer.</li>
+<li><strong>“Summarise this page.”</strong> On a Mac, Elisa can see the address and title of the page open in the browser, and reads it when it is public. The person turns it on in Elisa Desktop's settings.</li>
 <li><strong>Governed like everything else.</strong> Off until you turn it on; then roles decide who may use it (the <code>device-read</code> action class), and every call shows in the conversation's activity, stored encrypted.</li>
+</ul>
+</div>
+
+</section>
+
+<section class="alt" id="chrome">
+
+<div class="head">
+
+<p class="eyebrow">Elisa for Chrome</p>
+
+<h2>Elisa works in the web apps you are signed in to.</h2>
+<p>Elisa for Chrome is a browser extension with a chat in the side panel, connected to your Elisa with the person's own token. “Summarise this deal in the CRM”, “fill in this supplier form from the quote”: Elisa reads the page, clicks, types and chooses, in the person's tabs, signed in as them.</p>
+</div>
+
+<div class="checklist">
+
+<ul>
+<li><strong>No password on the server.</strong> Sessions stay in the person's browser: Elisa never receives their cookies or their credentials for those sites.</li>
+<li><strong>The person sees every step.</strong> Before an action that commits (send, pay, publish, delete, submit a form), the extension shows what it is and asks. Each person chooses when it asks, and a Stop button halts the run.</li>
+<li><strong>Sensitive sites stay out of reach.</strong> An editable block list covers password managers, account security, banks, tax and health portals; Elisa's own pages are always blocked, so it can never approve its own requests. Password, card and one-time-code fields are never read or typed.</li>
+<li><strong>Governed like everything else.</strong> Roles grant reading pages (<code>browser-read</code>) and acting on them (<code>browser-act</code>); no role has them by default. A page read counts as untrusted content, your approval rules still apply, and each step shows in the conversation's activity, never the text typed.</li>
+<li><strong>Nothing for us.</strong> What the extension reads goes only to your Elisa server, and the publisher receives no data, statistics or telemetry. <a href="/privacy-chrome.html">Privacy policy</a></li>
 </ul>
 </div>
 

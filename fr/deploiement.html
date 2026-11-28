@@ -74,7 +74,7 @@
 <p class="tag accent">Pour les grandes entreprises</p>
 
 <h3>Kubernetes</h3>
-<p>Un chart Helm avec plusieurs réplicas, des pods de traitement, un job de migration, des pods non root en lecture seule, et des bacs à sable de compétences (skills) dans des pods dédiés, isolés par gVisor† lorsque votre cluster le propose. Compatible avec les outils GitOps comme Argo CD et Flux&nbsp;: c'est ainsi que nous exploitons nos instances hébergées.</p>
+<p>Un chart Helm avec plusieurs réplicas, des pods de traitement, un job de migration, des pods non root en lecture seule, et des bacs à sable de compétences (skills) dans des pods dédiés, isolés par gVisor† lorsque votre cluster le propose. Compatible avec les outils GitOps comme Argo CD et Flux&nbsp;: c'est ainsi que nous exploitons nos instances hébergées. Un guide pas à pas accompagne votre équipe plateforme, des prérequis du cluster à l'exploitation, sur un cluster managé ou sur le vôtre.</p>
 </div>
 
 <div class="option">
@@ -98,7 +98,7 @@
 <p class="eyebrow">État des intégrations</p>
 
 <h2>Chaque intégration, validée sur vos systèmes.</h2>
-<p>État à la version 0.1.30. Les intégrations marquées «&nbsp;Validé à la mise en place&nbsp;» sont validées sur vos propres systèmes pendant la mise en place d'Elisa, avant que quiconque en dépende.</p>
+<p>État à la version 0.1.50. Les intégrations marquées «&nbsp;Validé à la mise en place&nbsp;» sont validées sur vos propres systèmes pendant la mise en place d'Elisa, avant que quiconque en dépende.</p>
 </div>
 
 <div class="compare plain">
@@ -159,6 +159,11 @@
 <tr>
 <td>Messagerie et agenda</td>
 <td>Microsoft (accès délégué)</td>
+<td><span class="tag">Validé à la mise en place†</span></td>
+</tr>
+<tr>
+<td>Sources de documents</td>
+<td>Google Drive, SharePoint et OneDrive, un dossier monté</td>
 <td><span class="tag">Validé à la mise en place†</span></td>
 </tr>
 <tr>
@@ -296,7 +301,7 @@ ELISA_MODELS__DEFAULT__MODEL=gpt-oss-120b
 <ul>
 <li>Base de données&nbsp;: PostgreSQL (SQLite pour les essais). Fichiers&nbsp;: un volume local ou partagé, ou un stockage objet (compatible S3, Google Cloud Storage†, Azure Blob Storage†).</li>
 <li>Chiffré au repos par défaut&nbsp;: les conversations dans la base de données et les fichiers sur le volume ou dans le bucket sont chiffrés sous une clé de stockage qui reste sur vos serveurs. Gardez-en une copie hors ligne à l'écart de vos sauvegardes, comme pour toute clé maîtresse.</li>
-<li>Auto-hébergé&nbsp;: tout reste dans votre réseau, à l'exception des flux sortants que vous configurez (fournisseur de modèle, recherche web, les hôtes que déclarent vos compétences ; la liste complète figure sur la page Sécurité).</li>
+<li>Auto-hébergé&nbsp;: tout reste dans votre réseau, à l'exception des flux sortants que vous configurez (fournisseur de modèle, les pages web qu'on demande à Elisa de lire, les hôtes que déclarent vos compétences ; la liste complète figure sur la page Sécurité).</li>
 <li>Hébergé par nos soins&nbsp;: en France, chez OVHcloud, instance dédiée, dans le cadre d'un accord de traitement des données.</li>
 <li>Réseau isolé (sans accès à Internet)&nbsp;: chargez les images hors ligne et utilisez un modèle que vous hébergez ; les mises à jour passent par un miroir du registre Elisa dans votre réseau.</li>
 </ul>
