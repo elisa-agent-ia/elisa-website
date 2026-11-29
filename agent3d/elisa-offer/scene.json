@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "id": "elisa-offer",
+  "title": "Elisa",
+  "ariaLabel": "Two glass cards side by side, one plain and one lit with the Elisa mark: running your skills yourself, or letting Elisa's team run them.",
+  "seed": 5,
+  "target": {
+    "kind": "hero",
+    "aspect": "1:1",
+    "budgetKb": 600,
+    "reducedMotion": "static",
+    "posterTime": 2.5,
+    "maxDpr": 2
+  },
+  "camera": {
+    "type": "perspective",
+    "fov": 32,
+    "position": [
+      0,
+      0.2,
+      10.5
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "environment": {
+    "background": {
+      "radial": [
+        "#0f2a2c",
+        "#070b14"
+      ],
+      "center": [
+        0.5,
+        0.48
+      ]
+    },
+    "lighting": "studio",
+    "lightingIntensity": 0.35
+  },
+  "lights": [
+    {
+      "id": "key",
+      "type": "directional",
+      "position": [
+        4,
+        6,
+        6
+      ],
+      "intensity": 1.6
+    },
+    {
+      "id": "rim",
+      "type": "point",
+      "position": [
+        -3,
+        2,
+        -3
+      ],
+      "color": "#2dd4bf",
+      "intensity": 30,
+      "distance": 12
+    },
+    {
+      "id": "fill",
+      "type": "hemisphere",
+      "skyColor": "#cfe9ff",
+      "groundColor": "#06121a",
+      "intensity": 0.4
+    }
+  ],
+  "objects": [
+    {
+      "id": "scene",
+      "kind": "group",
+      "behaviours": [
+        {
+          "type": "appear",
+          "effect": "scale",
+          "duration": 1.1,
+          "ease": "outBack"
+        },
+        {
+          "type": "followPointer",
+          "mode": "rotate",
+          "strength": 0.3,
+          "smoothing": 0.92
+        }
+      ],
+      "children": [
+        {
+          "id": "self",
+          "kind": "group",
+          "position": [
+            -0.7224999999999999,
+            -0.15,
+            -0.6
+          ],
+          "rotation": [
+            0,
+            18,
+            -6
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.08,
+              "speed": 0.25
+            },
+            {
+              "type": "sway",
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "angle": 8,
+              "speed": 0.1
+            }
+          ],
+          "children": [
+            {
+              "id": "a-f",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 2,
+                "height": 2.6,
+                "depth": 0.12,
+                "radius": 0.22
+              },
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "a-ring",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 0.42,
+                "tube": 0.02,
+                "radialSegments": 8,
+                "tubularSegments": 120
+              },
+              "position": [
+                0,
+                0.45,
+                0.08
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 1.2,
+                "opacity": 0.9,
+                "transparent": true
+              }
+            },
+            {
+              "id": "a-l1",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.1,
+                "height": 0.07,
+                "depth": 0.03,
+                "radius": 0.03
+              },
+              "position": [
+                0,
+                -0.35,
+                0.08
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.15
+              }
+            },
+            {
+              "id": "a-l2",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.8,
+                "height": 0.07,
+                "depth": 0.03,
+                "radius": 0.03
+              },
+              "position": [
+                0,
+                -0.6,
+                0.08
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.1
+              }
+            }
+          ]
+        },
+        {
+          "id": "managed",
+          "kind": "group",
+          "position": [
+            0.7224999999999999,
+            0.2,
+            0.4
+          ],
+          "rotation": [
+            0,
+            -16,
+            5
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.08,
+              "speed": 0.25,
+              "phase": 0.5
+            },
+            {
+              "type": "sway",
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "angle": 8,
+              "speed": 0.1
+            }
+          ],
+          "children": [
+            {
+              "id": "b-f",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 2,
+                "height": 2.6,
+                "depth": 0.12,
+                "radius": 0.22
+              },
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#0a2a2a",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22,
+                "emissive": "#0b3b37",
+                "emissiveIntensity": 0.35
+              }
+            },
+            {
+              "id": "b-mark",
+              "kind": "group",
+              "scale": 0.32,
+              "position": [
+                0,
+                0.5,
+                0.1
+              ],
+              "behaviours": [],
+              "children": [
+                {
+                  "id": "b-mark-plate",
+                  "kind": "mesh",
+                  "geometry": {
+                    "type": "roundedBox",
+                    "width": 2.2,
+                    "height": 2.2,
+                    "depth": 0.42,
+                    "radius": 0.36
+                  },
+                  "material": {
+                    "type": "physical",
+                    "color": "#060b14",
+                    "roughness": 0.4,
+                    "metalness": 0.25,
+                    "clearcoat": 1,
+                    "clearcoatRoughness": 0.18,
+                    "envMapIntensity": 0.22
+                  }
+                },
+                {
+                  "id": "b-mark-b1",
+                  "kind": "mesh",
+                  "geometry": {
+                    "type": "roundedBox",
+                    "width": 1.032,
+                    "height": 0.186,
+                    "depth": 0.12,
+                    "radius": 0.05
+                  },
+                  "position": [
+                    0,
+                    0.381,
+                    0.27
+                  ],
+                  "material": {
+                    "type": "physical",
+                    "color": "#f4f8fb",
+                    "roughness": 0.25,
+                    "clearcoat": 1,
+                    "emissive": "#ffffff",
+                    "emissiveIntensity": 0.25
+                  }
+                },
+                {
+                  "id": "b-mark-b2",
+                  "kind": "mesh",
+                  "geometry": {
+                    "type": "roundedBox",
+                    "width": 0.736,
+                    "height": 0.186,
+                    "depth": 0.12,
+                    "radius": 0.05
+                  },
+                  "position": [
+                    -0.148,
+                    0,
+                    0.27
+                  ],
+                  "material": {
+                    "preset": "neon",
+                    "color": "#2dd4bf",
+                    "emissive": "#2dd4bf",
+                    "emissiveIntensity": 2.2
+                  }
+                },
+                {
+                  "id": "b-mark-b3",
+                  "kind": "mesh",
+                  "geometry": {
+                    "type": "roundedBox",
+                    "width": 1.032,
+                    "height": 0.186,
+                    "depth": 0.12,
+                    "radius": 0.05
+                  },
+                  "position": [
+                    0,
+                    -0.381,
+                    0.27
+                  ],
+                  "material": {
+                    "type": "physical",
+                    "color": "#f4f8fb",
+                    "roughness": 0.25,
+                    "clearcoat": 1,
+                    "emissive": "#ffffff",
+                    "emissiveIntensity": 0.25
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-l1",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.1,
+                "height": 0.07,
+                "depth": 0.03,
+                "radius": 0.03
+              },
+              "position": [
+                0,
+                -0.35,
+                0.08
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 1.8
+              }
+            },
+            {
+              "id": "b-l2",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.8,
+                "height": 0.07,
+                "depth": 0.03,
+                "radius": 0.03
+              },
+              "position": [
+                0,
+                -0.6,
+                0.08
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.2
+              }
+            }
+          ]
+        }
+      ],
+      "scale": 0.95,
+      "position": [
+        -0.45,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "dust",
+      "kind": "particles",
+      "preset": "dust",
+      "count": 140,
+      "color": "#5eead4",
+      "size": 0.035,
+      "area": [
+        9,
+        9,
+        6
+      ]
+    }
+  ],
+  "postfx": [
+    {
+      "type": "bloom",
+      "strength": 0.6,
+      "radius": 0.55,
+      "threshold": 0.85
+    },
+    {
+      "type": "vignette",
+      "darkness": 0.6
+    },
+    {
+      "type": "smaa"
+    }
+  ]
+}

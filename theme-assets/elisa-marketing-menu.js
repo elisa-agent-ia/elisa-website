@@ -365,7 +365,16 @@
     });
   }
 
+  // A link to a folded section (#id on a <details>) opens it.
+  function openTarget() {
+    var id = decodeURIComponent((window.location.hash || "").slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === "DETAILS") el.open = true;
+  }
+
   function start() {
+    openTarget();
+    window.addEventListener("hashchange", openTarget);
     wireScrub();
     wireReveal();
     wireReplay();

@@ -1,0 +1,907 @@
+{
+  "version": 1,
+  "id": "elisa-deploy",
+  "title": "Elisa",
+  "ariaLabel": "The Elisa mark above three floating platforms: a cloud, a server rack and a closed vault, the three ways to run Elisa.",
+  "seed": 5,
+  "target": {
+    "kind": "hero",
+    "aspect": "1:1",
+    "budgetKb": 600,
+    "reducedMotion": "static",
+    "posterTime": 2.5,
+    "maxDpr": 2
+  },
+  "camera": {
+    "type": "perspective",
+    "fov": 32,
+    "position": [
+      0,
+      1.2,
+      10.5
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "environment": {
+    "background": {
+      "radial": [
+        "#0f2a2c",
+        "#070b14"
+      ],
+      "center": [
+        0.5,
+        0.48
+      ]
+    },
+    "lighting": "studio",
+    "lightingIntensity": 0.35
+  },
+  "lights": [
+    {
+      "id": "key",
+      "type": "directional",
+      "position": [
+        4,
+        6,
+        6
+      ],
+      "intensity": 1.6
+    },
+    {
+      "id": "rim",
+      "type": "point",
+      "position": [
+        -3,
+        2,
+        -3
+      ],
+      "color": "#2dd4bf",
+      "intensity": 30,
+      "distance": 12
+    },
+    {
+      "id": "fill",
+      "type": "hemisphere",
+      "skyColor": "#cfe9ff",
+      "groundColor": "#06121a",
+      "intensity": 0.4
+    }
+  ],
+  "objects": [
+    {
+      "id": "scene",
+      "kind": "group",
+      "rotation": [
+        12,
+        -10,
+        0
+      ],
+      "behaviours": [
+        {
+          "type": "appear",
+          "effect": "scale",
+          "duration": 1.1,
+          "ease": "outBack"
+        },
+        {
+          "type": "followPointer",
+          "mode": "rotate",
+          "strength": 0.3,
+          "smoothing": 0.92
+        }
+      ],
+      "children": [
+        {
+          "id": "core",
+          "kind": "group",
+          "scale": 0.62,
+          "position": [
+            0,
+            1.05,
+            0
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.08,
+              "speed": 0.25
+            },
+            {
+              "type": "sway",
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "angle": 16,
+              "speed": 0.1
+            }
+          ],
+          "children": [
+            {
+              "id": "core-plate",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 2.2,
+                "height": 2.2,
+                "depth": 0.42,
+                "radius": 0.36
+              },
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "core-b1",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.032,
+                "height": 0.186,
+                "depth": 0.12,
+                "radius": 0.05
+              },
+              "position": [
+                0,
+                0.381,
+                0.27
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.25
+              }
+            },
+            {
+              "id": "core-b2",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.736,
+                "height": 0.186,
+                "depth": 0.12,
+                "radius": 0.05
+              },
+              "position": [
+                -0.148,
+                0,
+                0.27
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2.2
+              }
+            },
+            {
+              "id": "core-b3",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.032,
+                "height": 0.186,
+                "depth": 0.12,
+                "radius": 0.05
+              },
+              "position": [
+                0,
+                -0.381,
+                0.27
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.25
+              }
+            }
+          ]
+        },
+        {
+          "id": "p-cloud",
+          "kind": "group",
+          "position": [
+            -2.1,
+            -1.05,
+            0.2
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.07,
+              "speed": 0.3,
+              "phase": 0
+            }
+          ],
+          "children": [
+            {
+              "id": "p-cloud-s",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.5,
+                "height": 0.18,
+                "depth": 1.5,
+                "radius": 0.08
+              },
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "p-cloud-rim",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 0.78,
+                "tube": 0.01,
+                "radialSegments": 8,
+                "tubularSegments": 120
+              },
+              "position": [
+                0,
+                0.1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 1.2,
+                "opacity": 0.7,
+                "transparent": true
+              }
+            },
+            {
+              "id": "cl1",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.3
+              },
+              "position": [
+                -0.25,
+                0.42,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.15
+              }
+            },
+            {
+              "id": "cl2",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.38
+              },
+              "position": [
+                0.12,
+                0.55,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.15
+              }
+            },
+            {
+              "id": "cl3",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.26
+              },
+              "position": [
+                0.42,
+                0.38,
+                0.05
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#f4f8fb",
+                "roughness": 0.25,
+                "clearcoat": 1,
+                "emissive": "#ffffff",
+                "emissiveIntensity": 0.15
+              }
+            }
+          ]
+        },
+        {
+          "id": "p-server",
+          "kind": "group",
+          "position": [
+            0,
+            -1.05,
+            0.9
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.07,
+              "speed": 0.3,
+              "phase": 0.33
+            }
+          ],
+          "children": [
+            {
+              "id": "p-server-s",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.5,
+                "height": 0.18,
+                "depth": 1.5,
+                "radius": 0.08
+              },
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "p-server-rim",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 0.78,
+                "tube": 0.01,
+                "radialSegments": 8,
+                "tubularSegments": 120
+              },
+              "position": [
+                0,
+                0.1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 1.2,
+                "opacity": 0.7,
+                "transparent": true
+              }
+            },
+            {
+              "id": "sv0",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.95,
+                "height": 0.22,
+                "depth": 0.7,
+                "radius": 0.05
+              },
+              "position": [
+                0,
+                0.25,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "sv0-l",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.5,
+                "height": 0.035,
+                "depth": 0.02,
+                "radius": 0.01
+              },
+              "position": [
+                -0.12,
+                0.25,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2.2
+              }
+            },
+            {
+              "id": "sv0-d",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.03
+              },
+              "position": [
+                0.33,
+                0.25,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            },
+            {
+              "id": "sv1",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.95,
+                "height": 0.22,
+                "depth": 0.7,
+                "radius": 0.05
+              },
+              "position": [
+                0,
+                0.52,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "sv1-l",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.5,
+                "height": 0.035,
+                "depth": 0.02,
+                "radius": 0.01
+              },
+              "position": [
+                -0.12,
+                0.52,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2.2
+              }
+            },
+            {
+              "id": "sv1-d",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.03
+              },
+              "position": [
+                0.33,
+                0.52,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            },
+            {
+              "id": "sv2",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.95,
+                "height": 0.22,
+                "depth": 0.7,
+                "radius": 0.05
+              },
+              "position": [
+                0,
+                0.79,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "sv2-l",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.5,
+                "height": 0.035,
+                "depth": 0.02,
+                "radius": 0.01
+              },
+              "position": [
+                -0.12,
+                0.79,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2.2
+              }
+            },
+            {
+              "id": "sv2-d",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.03
+              },
+              "position": [
+                0.33,
+                0.79,
+                0.36
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "p-vault",
+          "kind": "group",
+          "position": [
+            2.1,
+            -1.05,
+            0.2
+          ],
+          "behaviours": [
+            {
+              "type": "float",
+              "amplitude": 0.07,
+              "speed": 0.3,
+              "phase": 0.66
+            }
+          ],
+          "children": [
+            {
+              "id": "p-vault-s",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 1.5,
+                "height": 0.18,
+                "depth": 1.5,
+                "radius": 0.08
+              },
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "p-vault-rim",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 0.78,
+                "tube": 0.01,
+                "radialSegments": 8,
+                "tubularSegments": 120
+              },
+              "position": [
+                0,
+                0.1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 1.2,
+                "opacity": 0.7,
+                "transparent": true
+              }
+            },
+            {
+              "id": "vt",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.75,
+                "height": 0.75,
+                "depth": 0.75,
+                "radius": 0.12
+              },
+              "position": [
+                0,
+                0.5,
+                0
+              ],
+              "material": {
+                "type": "physical",
+                "color": "#060b14",
+                "roughness": 0.4,
+                "metalness": 0.25,
+                "clearcoat": 1,
+                "clearcoatRoughness": 0.18,
+                "envMapIntensity": 0.22
+              }
+            },
+            {
+              "id": "vt-r",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 0.22,
+                "tube": 0.03,
+                "radialSegments": 8,
+                "tubularSegments": 120
+              },
+              "position": [
+                0,
+                0.5,
+                0.39
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2
+              }
+            },
+            {
+              "id": "vt-h",
+              "kind": "mesh",
+              "geometry": {
+                "type": "roundedBox",
+                "width": 0.05,
+                "height": 0.18,
+                "depth": 0.04,
+                "radius": 0.02
+              },
+              "position": [
+                0,
+                0.5,
+                0.4
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "l1",
+          "kind": "mesh",
+          "geometry": {
+            "type": "tube",
+            "points": [
+              [
+                0,
+                0.4,
+                0
+              ],
+              [
+                -1.2,
+                -0.2,
+                0.15
+              ],
+              [
+                -2.1,
+                -0.85,
+                0.2
+              ]
+            ],
+            "radius": 0.008,
+            "tubularSegments": 40,
+            "radialSegments": 5
+          },
+          "material": {
+            "preset": "neon",
+            "color": "#2dd4bf",
+            "emissive": "#2dd4bf",
+            "emissiveIntensity": 0.9,
+            "opacity": 0.6,
+            "transparent": true
+          }
+        },
+        {
+          "id": "l2",
+          "kind": "mesh",
+          "geometry": {
+            "type": "tube",
+            "points": [
+              [
+                0,
+                0.4,
+                0
+              ],
+              [
+                0,
+                -0.2,
+                0.5
+              ],
+              [
+                0,
+                -0.85,
+                0.9
+              ]
+            ],
+            "radius": 0.008,
+            "tubularSegments": 40,
+            "radialSegments": 5
+          },
+          "material": {
+            "preset": "neon",
+            "color": "#2dd4bf",
+            "emissive": "#2dd4bf",
+            "emissiveIntensity": 0.9,
+            "opacity": 0.6,
+            "transparent": true
+          }
+        },
+        {
+          "id": "l3",
+          "kind": "mesh",
+          "geometry": {
+            "type": "tube",
+            "points": [
+              [
+                0,
+                0.4,
+                0
+              ],
+              [
+                1.2,
+                -0.2,
+                0.15
+              ],
+              [
+                2.1,
+                -0.85,
+                0.2
+              ]
+            ],
+            "radius": 0.008,
+            "tubularSegments": 40,
+            "radialSegments": 5
+          },
+          "material": {
+            "preset": "neon",
+            "color": "#2dd4bf",
+            "emissive": "#2dd4bf",
+            "emissiveIntensity": 0.9,
+            "opacity": 0.6,
+            "transparent": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "dust",
+      "kind": "particles",
+      "preset": "dust",
+      "count": 140,
+      "color": "#5eead4",
+      "size": 0.035,
+      "area": [
+        9,
+        9,
+        6
+      ]
+    }
+  ],
+  "postfx": [
+    {
+      "type": "bloom",
+      "strength": 0.6,
+      "radius": 0.55,
+      "threshold": 0.85
+    },
+    {
+      "type": "vignette",
+      "darkness": 0.6
+    },
+    {
+      "type": "smaa"
+    }
+  ]
+}
