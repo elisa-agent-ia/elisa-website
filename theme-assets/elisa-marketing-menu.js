@@ -285,7 +285,89 @@
     });
   }
 
+  // Scroll stories: [data-scrub] is a tall block with a sticky stage. The
+  // position through it (0..steps) marks every [data-s] reached (is-on, and
+  // past [data-off]: off), the current caption (is-cur) and sets --p (0..1).
+  // Not run with reduced motion: the CSS then shows the final state.
+  function wireScrub() {
+    var blocks = document.querySelectorAll("[data-scrub]");
+    if (!blocks.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    // A hint in each sticky stage says the block moves with the scroll; it
+    // fades out once the story is over (is-end).
+    var hintText = (root.lang || "").indexOf("fr") === 0 ? "Faites défiler" : "Scroll";
+    var items = Array.prototype.map.call(blocks, function (el) {
+      el.classList.add("is-live");
+      var stage = el.firstElementChild;
+      if (stage) {
+        var hint = document.createElement("p");
+        hint.className = "scroll-hint";
+        hint.setAttribute("aria-hidden", "true");
+        hint.innerHTML = '<span class="scroll-mouse"></span>';
+        hint.appendChild(document.createTextNode(hintText));
+        stage.appendChild(hint);
+      }
+      return { el: el, n: Number(el.getAttribute("data-steps")) || 1, marks: el.querySelectorAll("[data-s]"), last: -1 };
+    });
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight;
+      items.forEach(function (it) {
+        var r = it.el.getBoundingClientRect();
+        var run = Math.max(1, r.height - vh);
+        var p = Math.min(1, Math.max(0, -r.top / run));
+        var pos = Math.min(it.n - 0.001, p * it.n);
+        if (Math.abs(pos - it.last) < 0.002) return;
+        it.last = pos;
+        it.el.style.setProperty("--p", p.toFixed(4));
+        it.el.classList.toggle("is-end", p > 0.96);
+        var cur = Math.floor(pos);
+        for (var i = 0; i < it.marks.length; i++) {
+          var m = it.marks[i];
+          var s = Number(m.getAttribute("data-s"));
+          var off = m.getAttribute("data-off");
+          m.classList.toggle("is-on", pos >= s && !(off !== null && pos >= Number(off)));
+          m.classList.toggle("is-cur", Math.floor(s) === cur && s === Math.floor(s));
+        }
+      });
+    }
+    function request() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    }
+    window.addEventListener("scroll", request, { passive: true });
+    window.addEventListener("resize", request);
+    update();
+  }
+
+  // Reveal: [data-reveal] blocks fade in once when they enter the view.
+  function wireReveal() {
+    var els = document.querySelectorAll("[data-reveal]");
+    if (!els.length || !("IntersectionObserver" in window)) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var io = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add("is-in");
+            io.unobserve(e.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -12% 0px" }
+    );
+    Array.prototype.forEach.call(els, function (el) {
+      el.classList.add("is-armed");
+      io.observe(el);
+    });
+  }
+
   function start() {
+    wireScrub();
+    wireReveal();
     wireReplay();
     wireTopic();
     wireTheme();

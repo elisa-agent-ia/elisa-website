@@ -2,6 +2,14 @@
 <?xml-stylesheet type="text/xsl" href="https://www.elisa-agent.com/sitemaps/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.elisa-agent.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/"/>
+
+  </url>
+  <url>
     <loc>https://www.elisa-agent.com/privacy-chrome.html</loc>
     <lastmod>2026-11-28</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/privacy-chrome.html"/>
@@ -66,14 +74,6 @@
 
   </url>
   <url>
-    <loc>https://www.elisa-agent.com/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/"/>
-
-  </url>
-  <url>
     <loc>https://www.elisa-agent.com/deployment.html</loc>
     <lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/deployment.html"/>
@@ -96,6 +96,13 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/comparatif.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/compare.html"/>
 
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/"/>
   </url>
   <url>
     <loc>https://www.elisa-agent.com/fr/confidentialite-chrome.html</loc>
@@ -152,13 +159,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/legal-notice.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/mentions-legales.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/legal-notice.html"/>
-  </url>
-  <url>
-    <loc>https://www.elisa-agent.com/fr/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/"/>
   </url>
   <url>
     <loc>https://www.elisa-agent.com/fr/deploiement.html</loc>

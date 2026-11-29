@@ -1,0 +1,433 @@
+{
+  "version": 1,
+  "id": "elisa-core",
+  "title": "Elisa",
+  "ariaLabel": "The Elisa mark in dark glass, surrounded by rings of light standing for the controls around every action.",
+  "seed": 7,
+  "target": {
+    "kind": "hero",
+    "aspect": "1:1",
+    "budgetKb": 600,
+    "reducedMotion": "static",
+    "posterTime": 2.5,
+    "maxDpr": 2
+  },
+  "camera": {
+    "type": "perspective",
+    "fov": 32,
+    "position": [
+      0,
+      0.2,
+      10.5
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ]
+  },
+  "environment": {
+    "background": {
+      "radial": [
+        "#0f2a2c",
+        "#070b14"
+      ],
+      "center": [
+        0.5,
+        0.48
+      ]
+    },
+    "lighting": "studio",
+    "lightingIntensity": 0.35
+  },
+  "lights": [
+    {
+      "id": "key",
+      "type": "directional",
+      "position": [
+        4,
+        6,
+        6
+      ],
+      "intensity": 1.6
+    },
+    {
+      "id": "rim",
+      "type": "point",
+      "position": [
+        -3,
+        2,
+        -3
+      ],
+      "color": "#2dd4bf",
+      "intensity": 30,
+      "distance": 12
+    },
+    {
+      "id": "fill",
+      "type": "hemisphere",
+      "skyColor": "#cfe9ff",
+      "groundColor": "#06121a",
+      "intensity": 0.4
+    }
+  ],
+  "objects": [
+    {
+      "id": "core",
+      "kind": "group",
+      "rotation": [
+        -8,
+        -22,
+        0
+      ],
+      "behaviours": [
+        {
+          "type": "appear",
+          "effect": "scale",
+          "duration": 1.1,
+          "ease": "outBack"
+        },
+        {
+          "type": "followPointer",
+          "mode": "rotate",
+          "strength": 0.35,
+          "smoothing": 0.92
+        },
+        {
+          "type": "float",
+          "amplitude": 0.08,
+          "speed": 0.25
+        },
+        {
+          "type": "sway",
+          "angle": 16,
+          "speed": 0.1,
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "children": [
+        {
+          "id": "plate",
+          "kind": "mesh",
+          "geometry": {
+            "type": "roundedBox",
+            "width": 2.2,
+            "height": 2.2,
+            "depth": 0.42,
+            "radius": 0.36
+          },
+          "material": {
+            "type": "physical",
+            "color": "#060b14",
+            "roughness": 0.32,
+            "metalness": 0.55,
+            "clearcoat": 1,
+            "clearcoatRoughness": 0.12,
+            "envMapIntensity": 0.35
+          }
+        },
+        {
+          "id": "bar-top",
+          "kind": "mesh",
+          "geometry": {
+            "type": "roundedBox",
+            "width": 1.032,
+            "height": 0.186,
+            "depth": 0.12,
+            "radius": 0.05
+          },
+          "position": [
+            0,
+            0.381,
+            0.27
+          ],
+          "material": {
+            "type": "physical",
+            "color": "#f4f8fb",
+            "roughness": 0.25,
+            "clearcoat": 1,
+            "emissive": "#ffffff",
+            "emissiveIntensity": 0.25
+          }
+        },
+        {
+          "id": "bar-mid",
+          "kind": "mesh",
+          "geometry": {
+            "type": "roundedBox",
+            "width": 0.736,
+            "height": 0.186,
+            "depth": 0.12,
+            "radius": 0.05
+          },
+          "position": [
+            -0.148,
+            0,
+            0.27
+          ],
+          "material": {
+            "preset": "neon",
+            "color": "#2dd4bf",
+            "emissive": "#2dd4bf",
+            "emissiveIntensity": 2.2
+          }
+        },
+        {
+          "id": "bar-bot",
+          "kind": "mesh",
+          "geometry": {
+            "type": "roundedBox",
+            "width": 1.032,
+            "height": 0.186,
+            "depth": 0.12,
+            "radius": 0.05
+          },
+          "position": [
+            0,
+            -0.381,
+            0.27
+          ],
+          "material": {
+            "type": "physical",
+            "color": "#f4f8fb",
+            "roughness": 0.25,
+            "clearcoat": 1,
+            "emissive": "#ffffff",
+            "emissiveIntensity": 0.25
+          }
+        }
+      ],
+      "scale": 1.15
+    },
+    {
+      "id": "ring-a",
+      "kind": "group",
+      "rotation": [
+        72,
+        0,
+        10
+      ],
+      "children": [
+        {
+          "id": "ring-a-spin",
+          "kind": "group",
+          "behaviours": [
+            {
+              "type": "rotate",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "speed": 28
+            }
+          ],
+          "children": [
+            {
+              "id": "ring-a-t",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 1.95,
+                "tube": 0.012,
+                "radialSegments": 8,
+                "tubularSegments": 160
+              },
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 0.9,
+                "opacity": 0.8,
+                "transparent": true
+              }
+            },
+            {
+              "id": "ring-a-n0",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.06
+              },
+              "position": [
+                1.95,
+                0,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring-b",
+      "kind": "group",
+      "rotation": [
+        60,
+        35,
+        -20
+      ],
+      "children": [
+        {
+          "id": "ring-b-spin",
+          "kind": "group",
+          "behaviours": [
+            {
+              "type": "rotate",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "speed": -20
+            }
+          ],
+          "children": [
+            {
+              "id": "ring-b-t",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 2.45,
+                "tube": 0.009,
+                "radialSegments": 8,
+                "tubularSegments": 160
+              },
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 0.9,
+                "opacity": 0.5,
+                "transparent": true
+              }
+            },
+            {
+              "id": "ring-b-n0",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.06
+              },
+              "position": [
+                1.225,
+                2.122,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring-c",
+      "kind": "group",
+      "rotation": [
+        80,
+        -40,
+        25
+      ],
+      "children": [
+        {
+          "id": "ring-c-spin",
+          "kind": "group",
+          "behaviours": [
+            {
+              "type": "rotate",
+              "axis": [
+                0,
+                0,
+                1
+              ],
+              "speed": 14
+            }
+          ],
+          "children": [
+            {
+              "id": "ring-c-t",
+              "kind": "mesh",
+              "geometry": {
+                "type": "torus",
+                "radius": 2.95,
+                "tube": 0.008,
+                "radialSegments": 8,
+                "tubularSegments": 160
+              },
+              "material": {
+                "preset": "neon",
+                "color": "#2dd4bf",
+                "emissive": "#2dd4bf",
+                "emissiveIntensity": 0.9,
+                "opacity": 0.3,
+                "transparent": true
+              }
+            },
+            {
+              "id": "ring-c-n0",
+              "kind": "mesh",
+              "geometry": {
+                "type": "sphere",
+                "radius": 0.06
+              },
+              "position": [
+                -1.475,
+                2.555,
+                0
+              ],
+              "material": {
+                "preset": "neon",
+                "color": "#5eead4",
+                "emissive": "#5eead4",
+                "emissiveIntensity": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dust",
+      "kind": "particles",
+      "preset": "dust",
+      "count": 160,
+      "color": "#5eead4",
+      "size": 0.035,
+      "area": [
+        9,
+        9,
+        6
+      ]
+    }
+  ],
+  "postfx": [
+    {
+      "type": "bloom",
+      "strength": 0.7,
+      "radius": 0.55,
+      "threshold": 0.85
+    },
+    {
+      "type": "vignette",
+      "darkness": 0.6
+    },
+    {
+      "type": "smaa"
+    }
+  ]
+}
