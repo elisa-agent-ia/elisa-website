@@ -14,21 +14,21 @@
 ## Pages (English)
 
 - [Home](https://www.elisa-agent.com/): what Elisa is and what it changes for a company
-- [How Elisa works](https://www.elisa-agent.com/product.html): one request through identity, permissions, approvals, credentials, sandbox, masking and audit
+- [How it works](https://www.elisa-agent.com/how-it-works.html): one request through identity, permissions, approvals, credentials, sandbox, masking and audit
+- [Use cases](https://www.elisa-agent.com/use-cases.html): what finance, support, IT, sales, HR and legal teams hand over to Elisa
 - [Security](https://www.elisa-agent.com/security.html): the security model and its controls
-- [Deployment](https://www.elisa-agent.com/deployment.html): self-hosted, Kubernetes or hosted in France; models; integration status
-- [Why Elisa](https://www.elisa-agent.com/compare.html): what sets Elisa apart
-- [Solutions](https://www.elisa-agent.com/solutions.html): use cases by team
-- [Offers](https://www.elisa-agent.com/offers.html): prices per user and hosting
+- [Hosting](https://www.elisa-agent.com/hosting.html): self-hosted, Kubernetes or hosted in France; models; integration status
+- [Why Elisa](https://www.elisa-agent.com/why-elisa.html): what sets Elisa apart, side by side by capability
+- [Pricing](https://www.elisa-agent.com/pricing.html): prices per user, offers and who runs what
 - [Contact](https://www.elisa-agent.com/contact.html)
 
 ## Pages (français)
 
 - [Accueil](https://www.elisa-agent.com/fr/)
-- [Fonctionnement](https://www.elisa-agent.com/fr/produit.html)
+- [Fonctionnement](https://www.elisa-agent.com/fr/fonctionnement.html)
+- [Cas d'usage](https://www.elisa-agent.com/fr/cas-usage.html)
 - [Sécurité](https://www.elisa-agent.com/fr/securite.html)
-- [Déploiement](https://www.elisa-agent.com/fr/deploiement.html)
-- [Pourquoi Elisa](https://www.elisa-agent.com/fr/comparatif.html)
-- [Solutions](https://www.elisa-agent.com/fr/solutions.html)
-- [Offres](https://www.elisa-agent.com/fr/offres.html)
+- [Hébergement](https://www.elisa-agent.com/fr/hebergement.html)
+- [Pourquoi Elisa](https://www.elisa-agent.com/fr/pourquoi-elisa.html)
+- [Tarifs](https://www.elisa-agent.com/fr/tarifs.html)
 - [Contact](https://www.elisa-agent.com/fr/contact.html)
