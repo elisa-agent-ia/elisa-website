@@ -2,6 +2,293 @@
 <?xml-stylesheet type="text/xsl" href="https://www.elisa-agent.com/sitemaps/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.elisa-agent.com/docs/skills.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/skills.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/skills.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/roles-and-approvals.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/roles-and-approvals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/roles-and-approvals.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/repository-layout.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/repository-layout.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/repository-layout.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-roles.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-roles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-roles.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-retention.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-retention.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-retention.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-redaction.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-redaction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-redaction.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-library.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-library.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-library.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-approvals.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-approvals.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-approvals.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-anonymization.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-anonymization.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-anonymization.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-alerts.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-alerts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-alerts.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policy-actions.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policy-actions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policy-actions.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/policies.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/policies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/policies.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/models.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/models.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/models.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/memory.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/memory.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/memory.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/knowledge.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/knowledge.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/knowledge.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/kanban.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/kanban.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/kanban.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/introduction.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/introduction.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/introduction.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/instructions-and-agents.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/instructions-and-agents.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/instructions-and-agents.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/installation.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/installation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/installation.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/governance-repository.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/governance-repository.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/governance-repository.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/environment-variables.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/environment-variables.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/environment-variables.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-tools.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-tools.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-tools.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-sign-in.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-sign-in.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-sign-in.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-secrets.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-secrets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-secrets.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-runs.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-runs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-runs.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-organisation.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-organisation.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-observability.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-observability.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-observability.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-models.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-models.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-models.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-governance.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-governance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-governance.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-essentials.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-essentials.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-essentials.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-documents.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-documents.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-documents.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-conversations.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-conversations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-conversations.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/env-channels.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/env-channels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/env-channels.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/elisa-yaml.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/elisa-yaml.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/elisa-yaml.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/document-library.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/document-library.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/document-library.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/connected-accounts.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/connected-accounts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/connected-accounts.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/configuration.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/configuration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/configuration.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/channels.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/channels.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/channels.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/audit-and-usage.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/audit-and-usage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/audit-and-usage.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/applications.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/applications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/applications.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/anonymization.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/anonymization.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/anonymization.html"/>
+
+  </url>
+  <url>
     <loc>https://www.elisa-agent.com/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/"/>

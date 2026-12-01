@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Roles and approvals | Elisa docs</title><script>(function(){var r=document.documentElement;r.className+=" js";try{var t=localStorage.getItem("elisa-theme");if(t==="dark"||t==="light")r.setAttribute("data-theme",t)}catch(e){}})();</script><meta name="description" content="Map identity-provider groups to Elisa roles, grant skills, action classes, library spaces, apps and budgets, and require approvals."/><link rel="canonical" href="https://www.elisa-agent.com/docs/roles-and-approvals.html"/><meta property="og:type" content="website"/><meta property="og:site_name" content="Elisa"/><meta property="og:title" content="Roles and approvals | Elisa docs"/><meta property="og:description" content="Map identity-provider groups to Elisa roles, grant skills, action classes, library spaces, apps and budgets, and require approvals."/><meta property="og:image" content="https://www.elisa-agent.com/og/elisa-en.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Elisa, the secure AI agent platform for companies"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Roles and approvals | Elisa docs"/><meta name="twitter:description" content="Map identity-provider groups to Elisa roles, grant skills, action classes, library spaces, apps and budgets, and require approvals."/><meta name="twitter:image" content="https://www.elisa-agent.com/og/elisa-en.png"/><meta name="twitter:image:alt" content="Elisa, the secure AI agent platform for companies"/><meta property="og:url" content="https://www.elisa-agent.com/docs/roles-and-approvals.html"/><meta name="color-scheme" content="light dark"/><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"/><meta name="theme-color" content="#070b14" media="(prefers-color-scheme: dark)"/><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2026%2026%22%3E%3Crect%20width%3D%2226%22%20height%3D%2226%22%20rx%3D%227%22%20fill%3D%22%230a0f1c%22%2F%3E%3Cpath%20d%3D%22M8%208.5h10M8%2017.5h10%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M8%2013h6.5%22%20stroke%3D%22%232dd4bf%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E"/><link rel="stylesheet" href="/theme-assets/elisa-marketing.css"/><script src="/theme-assets/elisa-marketing-menu.js" defer=""></script><script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","@id":"https://www.elisa-agent.com/#organization","name":"Elisa","url":"https://www.elisa-agent.com/","logo":"https://www.elisa-agent.com/brand/elisa-512.png","description":"Elisa is an AI agent orchestrator that works with your company's business skills. It acts on your systems under your rules: you decide who may do what, sensitive actions wait for approval, every action is recorded.","contactPoint":[{"@type":"ContactPoint","contactType":"security","email":"security@elisa-agent.com"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.elisa-agent.com/"},{"@type":"ListItem","position":2,"name":"Roles and approvals | Elisa docs","item":"https://www.elisa-agent.com/docs/roles-and-approvals.html"}]}]</script><link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/roles-and-approvals.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/roles-and-approvals.html" />
+<meta property="og:locale" content="en_US" /></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="container site-header__inner"><a class="brand" href="/"><svg viewBox="0 0 26 26" width="26" height="26" aria-hidden="true" focusable="false"><rect width="26" height="26" rx="7" fill="var(--color-text)"></rect><path d="M8 8.5h10" stroke="var(--color-bg)" stroke-width="2.2" stroke-linecap="round"></path><path d="M8 13h6.5" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round"></path><path d="M8 17.5h10" stroke="var(--color-bg)" stroke-width="2.2" stroke-linecap="round"></path></svg><span>Elisa</span></a><nav id="site-nav" class="site-nav" aria-label="Main"><ul><li><a href="/how-it-works.html">How it works</a></li><li><a href="/use-cases.html">Use cases</a></li><li><a href="/security.html">Security</a></li><li><a href="/hosting.html">Hosting</a></li><li><a href="/why-elisa.html">Why Elisa</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/docs/" aria-current="page">Docs</a></li></ul><div class="site-nav__cta"><a class="btn primary" href="/demo.html">Request a demo</a></div></nav><div class="site-tools"><div class="langswitch" data-cms-langswitch="header"></div><button class="icon-btn theme-toggle" type="button" data-theme-toggle="true" aria-label="Switch between light and dark theme" title="Switch between light and dark theme" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button><a class="btn primary sm" href="/demo.html">Request a demo</a><button class="icon-btn burger" type="button" data-burger="true" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header><main id="main" tabindex="-1"><div class="docs-shell"><details class="docs-menu"><summary>Documentation menu</summary><div class="docs-menu-body"><nav class="docs-nav" aria-label="Documentation"><p class="dn-home"><a href="/docs/">Documentation home</a></p><details class="dn-group"><summary class="dn-title">Getting started</summary><ul class="dn-list"><li><a href="/docs/introduction.html">Introduction</a></li><li><a href="/docs/installation.html">Installation</a></li><li><a href="/docs/configuration.html">Configuration</a></li></ul></details><details class="dn-group" open=""><summary class="dn-title">Features</summary><ul class="dn-list"><li><a href="/docs/roles-and-approvals.html" aria-current="page">Roles and approvals</a></li><li><a href="/docs/connected-accounts.html">Connected accounts</a></li><li><a href="/docs/document-library.html">Document library</a></li><li><a href="/docs/anonymization.html">Anonymization</a></li><li><a href="/docs/memory.html">Memory</a></li><li><a href="/docs/audit-and-usage.html">Audit and usage</a></li><li><a href="/docs/models.html">Models</a></li><li><a href="/docs/channels.html">Channels and notifications</a></li><li><a href="/docs/kanban.html">Boards and scheduled work</a></li><li><a href="/docs/applications.html">Applications</a></li></ul></details><details class="dn-group"><summary class="dn-title">Governance repository</summary><ul class="dn-list"><li><a href="/docs/governance-repository.html">Overview</a></li><li><a href="/docs/repository-layout.html">What is in the repository</a></li><li><a href="/docs/elisa-yaml.html">elisa.yaml</a></li><li><a href="/docs/instructions-and-agents.html">Instructions and specialist agents</a></li><li><a href="/docs/skills.html">Skills</a></li><li><a href="/docs/knowledge.html">Knowledge</a></li><li><a href="/docs/policies.html">Policies</a><ul class="dn-sub"><li><a href="/docs/policy-roles.html">roles.yaml</a></li><li><a href="/docs/policy-actions.html">actions.yaml</a></li><li><a href="/docs/policy-approvals.html">approvals.yaml</a></li><li><a href="/docs/policy-anonymization.html">anonymization.yaml</a></li><li><a href="/docs/policy-redaction.html">redaction.yaml</a></li><li><a href="/docs/policy-retention.html">retention.yaml</a></li><li><a href="/docs/policy-alerts.html">alerts.yaml</a></li><li><a href="/docs/policy-library.html">library.yaml</a></li></ul></li></ul></details><details class="dn-group"><summary class="dn-title">Environment variables</summary><ul class="dn-list"><li><a href="/docs/environment-variables.html">Overview</a></li><li><a href="/docs/env-essentials.html">Essentials</a></li><li><a href="/docs/env-sign-in.html">Sign-in and access</a></li><li><a href="/docs/env-models.html">AI models</a></li><li><a href="/docs/env-conversations.html">Conversations and memory</a></li><li><a href="/docs/env-documents.html">Files and documents</a></li><li><a href="/docs/env-secrets.html">Secrets and connected accounts</a></li><li><a href="/docs/env-runs.html">Runs, agents and scheduling</a></li><li><a href="/docs/env-tools.html">Tools, sandbox and apps</a></li><li><a href="/docs/env-governance.html">Governance repository and packs</a></li><li><a href="/docs/env-channels.html">Channels and notifications</a></li><li><a href="/docs/env-observability.html">Audit, observability and usage</a></li><li><a href="/docs/env-organisation.html">Organisation and languages</a></li></ul></details></nav></div></details><aside class="docs-side" aria-label="Documentation menu"><label class="docs-filter"><span class="sr-only">Filter pages</span><input type="search" placeholder="Filter pages" autoComplete="off"/></label><nav class="docs-nav" aria-label="Documentation"><p class="dn-home"><a href="/docs/">Documentation home</a></p><details class="dn-group"><summary class="dn-title">Getting started</summary><ul class="dn-list"><li><a href="/docs/introduction.html">Introduction</a></li><li><a href="/docs/installation.html">Installation</a></li><li><a href="/docs/configuration.html">Configuration</a></li></ul></details><details class="dn-group" open=""><summary class="dn-title">Features</summary><ul class="dn-list"><li><a href="/docs/roles-and-approvals.html" aria-current="page">Roles and approvals</a></li><li><a href="/docs/connected-accounts.html">Connected accounts</a></li><li><a href="/docs/document-library.html">Document library</a></li><li><a href="/docs/anonymization.html">Anonymization</a></li><li><a href="/docs/memory.html">Memory</a></li><li><a href="/docs/audit-and-usage.html">Audit and usage</a></li><li><a href="/docs/models.html">Models</a></li><li><a href="/docs/channels.html">Channels and notifications</a></li><li><a href="/docs/kanban.html">Boards and scheduled work</a></li><li><a href="/docs/applications.html">Applications</a></li></ul></details><details class="dn-group"><summary class="dn-title">Governance repository</summary><ul class="dn-list"><li><a href="/docs/governance-repository.html">Overview</a></li><li><a href="/docs/repository-layout.html">What is in the repository</a></li><li><a href="/docs/elisa-yaml.html">elisa.yaml</a></li><li><a href="/docs/instructions-and-agents.html">Instructions and specialist agents</a></li><li><a href="/docs/skills.html">Skills</a></li><li><a href="/docs/knowledge.html">Knowledge</a></li><li><a href="/docs/policies.html">Policies</a><ul class="dn-sub"><li><a href="/docs/policy-roles.html">roles.yaml</a></li><li><a href="/docs/policy-actions.html">actions.yaml</a></li><li><a href="/docs/policy-approvals.html">approvals.yaml</a></li><li><a href="/docs/policy-anonymization.html">anonymization.yaml</a></li><li><a href="/docs/policy-redaction.html">redaction.yaml</a></li><li><a href="/docs/policy-retention.html">retention.yaml</a></li><li><a href="/docs/policy-alerts.html">alerts.yaml</a></li><li><a href="/docs/policy-library.html">library.yaml</a></li></ul></li></ul></details><details class="dn-group"><summary class="dn-title">Environment variables</summary><ul class="dn-list"><li><a href="/docs/environment-variables.html">Overview</a></li><li><a href="/docs/env-essentials.html">Essentials</a></li><li><a href="/docs/env-sign-in.html">Sign-in and access</a></li><li><a href="/docs/env-models.html">AI models</a></li><li><a href="/docs/env-conversations.html">Conversations and memory</a></li><li><a href="/docs/env-documents.html">Files and documents</a></li><li><a href="/docs/env-secrets.html">Secrets and connected accounts</a></li><li><a href="/docs/env-runs.html">Runs, agents and scheduling</a></li><li><a href="/docs/env-tools.html">Tools, sandbox and apps</a></li><li><a href="/docs/env-governance.html">Governance repository and packs</a></li><li><a href="/docs/env-channels.html">Channels and notifications</a></li><li><a href="/docs/env-observability.html">Audit, observability and usage</a></li><li><a href="/docs/env-organisation.html">Organisation and languages</a></li></ul></details></nav></aside><article class="docs-main"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/docs/">Docs</a></li><li>Features</li><li aria-current="page">Roles and approvals</li></ol></nav><header class="docs-head"><h1>Roles and approvals</h1><p class="lead">How identity-provider groups become Elisa roles, what a role grants, and which actions wait for an approval.</p></header><details class="docs-toc-m"><summary>On this page</summary><ul><li><a href="#from-groups-to-roles">From groups to roles</a></li><li><a href="#what-a-role-grants">What a role grants</a></li><li><a href="#action-classes">Action classes</a></li><li><a href="#approvals">Approvals</a></li><li><a href="#a-realistic-roles-yaml">A realistic roles.yaml</a></li><li><a href="#the-first-administrator">The first administrator</a></li><li><a href="#configuration">Configuration</a></li><li><a href="#related">Related</a></li></ul></details><div class="docs-body"><p>In Elisa, nobody is listed by hand and nothing is granted by default. People sign in with your identity provider, their groups map to roles in the governance repository, and each role grants a precise set of capabilities. Actions that carry risk can wait for an approval before they run.</p>
+<h2 id="from-groups-to-roles"><a class="anchor" href="#from-groups-to-roles" aria-hidden="true" tabindex="-1">#</a>From groups to roles</h2>
+<p>Roles are defined in <code>policies/roles.yaml</code> of the <a href="/docs/governance-repository.html">governance repository</a>. The same file maps identity-provider groups or claims to those roles, per sign-in connector (Microsoft Entra ID, Google Workspace, Keycloak or any OpenID Connect provider).</p>
+<p>A mapping matches on exactly one of:</p>
+<ul>
+<li>a <strong>group</strong> carried in the sign-in token (or read from the directory),</li>
+<li>a <strong>claim and value</strong>, such as a Keycloak realm role,</li>
+<li>a verified <strong>e-mail</strong> address,</li>
+<li>a verified <strong>e-mail domain</strong>, to cover the whole company in one line.</li>
+</ul>
+<p>Day-to-day changes happen in your identity provider, not in Elisa. A new hire who joins the right group gets the right role; someone who changes team gets the new role; someone who leaves loses access. Roles are recomputed on every request from the person's groups against the current <code>roles.yaml</code>. With a directory connector, Elisa also syncs groups on a schedule and disables people the directory reports as gone, so a departure takes effect without waiting for a sign-in.</p>
+<p>A short <code>users</code> list can grant roles to one person directly, for exceptions such as an external auditor. Keep it short; groups are easier to review.</p>
+<h2 id="what-a-role-grants"><a class="anchor" href="#what-a-role-grants" aria-hidden="true" tabindex="-1">#</a>What a role grants</h2>
+<p>A person's permissions are the union of their roles. A role grants entries in several dimensions, with glob patterns allowed:</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Grants</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>skills</code></td>
+<td>Skills, skill categories or bundled packs</td>
+<td><code>[elisa-utils, acme-crm]</code></td>
+</tr>
+<tr>
+<td><code>actions</code></td>
+<td>Action classes (below)</td>
+<td><code>[read, write, web]</code></td>
+</tr>
+<tr>
+<td><code>knowledge</code></td>
+<td>Knowledge base categories</td>
+<td><code>[global, acme-crm]</code></td>
+</tr>
+<tr>
+<td><code>models</code></td>
+<td>Model aliases the deployment defines</td>
+<td><code>[default, fast]</code></td>
+</tr>
+<tr>
+<td><code>library</code></td>
+<td>Document library spaces to read and write</td>
+<td><code>{read: [company, personal], write: [personal]}</code></td>
+</tr>
+<tr>
+<td><code>apps</code></td>
+<td>Web applications served next to Elisa</td>
+<td><code>[crm]</code></td>
+</tr>
+<tr>
+<td><code>budget</code></td>
+<td>A model spending limit</td>
+<td><code>{monthly_usd: 30}</code></td>
+</tr>
+</tbody></table>
+<p>A skill the person cannot use is absent from what the model sees, and refused if it is called anyway. A budget can be a monthly amount, a daily token count or unlimited; a person gets the most generous limit among their roles. Every key is described in <a href="/docs/policy-roles.html">Roles policy</a>.</p>
+<h2 id="action-classes"><a class="anchor" href="#action-classes" aria-hidden="true" tabindex="-1">#</a>Action classes</h2>
+<p>Every skill declares the classes of action it performs, and a role must grant all of them. Approval rules and usage limits apply per class.</p>
+<table>
+<thead>
+<tr>
+<th>Built-in class</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>read</code></td>
+<td>Reads data the person may see</td>
+</tr>
+<tr>
+<td><code>write</code></td>
+<td>Creates or changes data</td>
+</tr>
+<tr>
+<td><code>prod-write</code></td>
+<td>Changes production systems (implies <code>write</code>)</td>
+</tr>
+<tr>
+<td><code>delegated-data</code></td>
+<td>Reads a person's own data from an account they connected</td>
+</tr>
+<tr>
+<td><code>web</code></td>
+<td>Reads public web pages by URL</td>
+</tr>
+<tr>
+<td><code>device-read</code>, <code>device-write</code>, <code>device-exec</code></td>
+<td>Work with files on the person's own computer, through the Elisa Voice desktop app, when the deployment enables it</td>
+</tr>
+<tr>
+<td><code>browser-read</code>, <code>browser-act</code></td>
+<td>Read or act in the person's own browser tabs, through the Elisa for Chrome extension, when the deployment enables it</td>
+</tr>
+<tr>
+<td><code>audit-all</code></td>
+<td>Opens everyone's audit trail and usage, for auditors</td>
+</tr>
+</tbody></table>
+<p>Your company adds its own classes in <code>policies/actions.yaml</code> (see <a href="/docs/policy-actions.html">Actions policy</a>), such as <code>payment</code> or <code>customer-send</code>, each with a description, a risk level and the classes it implies. The same file sets usage limits, per person or for the whole organisation: "at most 50 payments a day for the company", "300 web pages a day per person".</p>
+<p>Reading external data (a web page, a connected mailbox) marks the conversation as untrusted. A write that follows then asks the person to confirm, so instructions hidden in a page or an e-mail cannot quietly trigger an action.</p>
+<h2 id="approvals"><a class="anchor" href="#approvals" aria-hidden="true" tabindex="-1">#</a>Approvals</h2>
+<p><code>policies/approvals.yaml</code> says which classes need an approval and who gives it. While an approval is pending, the run is suspended until someone decides; each rule can set a timeout and a reason shown to the approver.</p>
+<table>
+<thead>
+<tr>
+<th>Approver</th>
+<th>Who decides</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>user</code></td>
+<td>The person who asked, confirming in the conversation</td>
+</tr>
+<tr>
+<td><code>owner</code></td>
+<td>The owner of the data, for example before Elisa reads their mailbox</td>
+</tr>
+<tr>
+<td><code>named</code></td>
+<td>A member of the listed roles, or a listed person</td>
+</tr>
+</tbody></table>
+<p>A <code>named</code> approval is never decided by the person who requested it, unless the rule explicitly allows it: production changes and payments get a second pair of eyes. Approvers see the values the decision applies to. A rule can be narrowed to some skills, and a rule on a class also covers the classes that imply it. Approvals appear in each approver's approvals inbox in the WebUI, and can also be decided from Slack when the deployment configures it. Every request and decision is recorded in the <a href="/docs/audit-and-usage.html">audit trail</a>.</p>
+<p>The repository checker warns when a skill uses a high-risk class that no approval rule covers. Every key of an approval rule is described in <a href="/docs/policy-approvals.html">Approvals policy</a>.</p>
+<h2 id="a-realistic-roles-yaml"><a class="anchor" href="#a-realistic-roles-yaml" aria-hidden="true" tabindex="-1">#</a>A realistic roles.yaml</h2>
+<pre><code class="language-yaml">roles:
+  employee:
+    skills: [elisa-utils, elisa-knowledge, elisa-help, elisa-propose]
+    actions: [read, write, web]
+    knowledge: [global]
+    models: [default]
+    library: { read: [company, personal], write: [personal] }
+    budget: { monthly_usd: 30 }
+  platform-admin:
+    skills: ["*"]
+    actions: ["*"]
+mappings:
+  - { connector: microsoft, group: "6f1c2a8e-3b7d-4c1e-9a2f-0d5e8b7c4a11", role: employee }
+  - { connector: keycloak, claim: realm_access.roles, value: elisa-admin, role: platform-admin }
+users:
+  - { email: auditor@example.com, roles: [auditor], note: "external audit" }
+</code></pre>
+<h2 id="the-first-administrator"><a class="anchor" href="#the-first-administrator" aria-hidden="true" tabindex="-1">#</a>The first administrator</h2>
+<p>Until <code>roles.yaml</code> grants someone a role, nobody has rights. For the very first sign-in, the platform team sets <code>ELISA_BOOTSTRAP_ADMINS</code> to one or more verified e-mail addresses. They get the admin role only while the file grants nobody a role; once the mappings give administrators their role, the variable is removed. An emergency switch, <code>ELISA_BOOTSTRAP_EMERGENCY</code>, reopens that access if nobody can sign in as an administrator. Every use is logged and audited.</p>
+<div class="note"><p>The environment can never widen <code>roles.yaml</code> or any other policy. The bootstrap administrators are the only exception, and every use of it is audited.</p></div>
+
+<h2 id="configuration"><a class="anchor" href="#configuration" aria-hidden="true" tabindex="-1">#</a>Configuration</h2>
+<ul>
+<li><a href="/docs/env-sign-in.html#elisa_auth__connectors"><code>ELISA_AUTH__CONNECTORS</code></a>: the sign-in connectors that mappings refer to.</li>
+<li><a href="/docs/env-sign-in.html#elisa_auth__max_stale_login"><code>ELISA_AUTH__MAX_STALE_LOGIN</code></a>: how old a sign-in a token, chat account or resumed run may rely on.</li>
+<li><a href="/docs/env-sign-in.html#elisa_directory__connectors"><code>ELISA_DIRECTORY__CONNECTORS</code></a>, <a href="/docs/env-sign-in.html#elisa_directory__groups"><code>ELISA_DIRECTORY__GROUPS</code></a> and <a href="/docs/env-sign-in.html#elisa_directory__sync_interval"><code>ELISA_DIRECTORY__SYNC_INTERVAL</code></a>: groups the tokens leave out, and departures.</li>
+<li><a href="/docs/env-essentials.html#elisa_bootstrap_admins"><code>ELISA_BOOTSTRAP_ADMINS</code></a> and <a href="/docs/env-essentials.html#elisa_bootstrap_emergency"><code>ELISA_BOOTSTRAP_EMERGENCY</code></a>: the first administrators.</li>
+</ul>
+<h2 id="related"><a class="anchor" href="#related" aria-hidden="true" tabindex="-1">#</a>Related</h2>
+<ul>
+<li><a href="/docs/policies.html">Policies</a></li>
+<li><a href="/docs/governance-repository.html">Governance repository</a></li>
+<li><a href="/docs/connected-accounts.html">Connected accounts</a></li>
+<li><a href="/docs/document-library.html">Document library</a></li>
+<li><a href="/docs/applications.html">Applications</a></li>
+<li><a href="/docs/audit-and-usage.html">Audit and usage</a></li>
+<li><a href="/docs/models.html">Models</a></li>
+</ul>
+</div><nav class="docs-pager" aria-label="Previous and next pages"><a class="prev" href="/docs/configuration.html"><span>Previous</span>Configuration</a><a class="next" href="/docs/connected-accounts.html"><span>Next</span>Connected accounts</a></nav></article><aside class="docs-toc" aria-label="On this page"><p class="dn-title">On this page</p><ul><li><a href="#from-groups-to-roles">From groups to roles</a></li><li><a href="#what-a-role-grants">What a role grants</a></li><li><a href="#action-classes">Action classes</a></li><li><a href="#approvals">Approvals</a></li><li><a href="#a-realistic-roles-yaml">A realistic roles.yaml</a></li><li><a href="#the-first-administrator">The first administrator</a></li><li><a href="#configuration">Configuration</a></li><li><a href="#related">Related</a></li></ul></aside><script>(function(){var d=document,q=d.querySelector(".docs-filter input");if(q){var items=[].slice.call(d.querySelectorAll(".docs-side .docs-nav li")),groups=[].slice.call(d.querySelectorAll(".docs-side .dn-group"));q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();items.forEach(function(li){li.hidden=!!v&&li.textContent.toLowerCase().indexOf(v)<0});groups.forEach(function(g){var any=g.querySelector("li:not([hidden])");g.hidden=!!v&&!any;if(v&&any)g.open=true})})}var f=d.querySelector(".ev-filter input");if(f){var evs=[].slice.call(d.querySelectorAll(".ev")),secs=[].slice.call(d.querySelectorAll(".ev-list")),c=d.querySelector(".ev-filter output");f.addEventListener("input",function(){var v=f.value.trim().toLowerCase(),n=0;evs.forEach(function(e){var hit=!v||e.textContent.toLowerCase().indexOf(v)>=0;e.hidden=!hit;if(hit)n++;var g=e.closest("details");if(g&&v&&hit)g.open=true});secs.forEach(function(s){var h=s.previousElementSibling;var any=s.querySelector(".ev:not([hidden])");s.hidden=!any;if(h&&/^H[23]$/.test(h.tagName))h.hidden=!any&&!!v});if(c)c.textContent=v?n+" match"+(n===1?"":"es"):""})}var cur=d.querySelector(".docs-side [aria-current]");if(cur&&cur.scrollIntoView&&window.innerWidth>=1024){var nav=d.querySelector(".docs-side");if(nav&&cur.offsetTop>nav.clientHeight-80)nav.scrollTop=cur.offsetTop-nav.clientHeight/2}function o(){var t=location.hash&&d.getElementById(decodeURIComponent(location.hash.slice(1)));var g=t&&t.closest("details");if(g&&!g.open){g.open=true;t.scrollIntoView()}}o();addEventListener("hashchange",o)})();</script></div></main><footer class="site-footer"><div class="container"><div class="site-footer__grid"><div class="site-footer__about"><a class="brand" href="/"><svg viewBox="0 0 26 26" width="26" height="26" aria-hidden="true" focusable="false"><rect width="26" height="26" rx="7" fill="var(--color-text)"></rect><path d="M8 8.5h10" stroke="var(--color-bg)" stroke-width="2.2" stroke-linecap="round"></path><path d="M8 13h6.5" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round"></path><path d="M8 17.5h10" stroke="var(--color-bg)" stroke-width="2.2" stroke-linecap="round"></path></svg><span>Elisa</span></a><p>The AI agent orchestrator that works with your company&#x27;s business skills, under your rules. Your servers or ours in France, your choice of AI model.</p></div><nav aria-label="Platform"><h2>Platform</h2><ul><li><a href="/how-it-works.html">How it works</a></li><li><a href="/hosting.html">Hosting &amp; models</a></li><li><a href="/hosting.html#status">Integration status</a></li><li><a href="/why-elisa.html">Why Elisa</a></li><li><a href="/docs/">Documentation</a></li></ul></nav><nav aria-label="Use cases"><h2>Use cases</h2><ul><li><a href="/use-cases.html#departments">By department</a></li><li><a href="/use-cases.html#leaders">For business leaders</a></li><li><a href="/use-cases.html#cio">For CIOs</a></li><li><a href="/use-cases.html#ciso">For CISOs</a></li></ul></nav><nav aria-label="Security &amp; trust"><h2>Security &amp; trust</h2><ul><li><a href="/security.html">Security model</a></li><li><a href="/security.html#threats">Agent threats, mapped</a></li><li><a href="/security.html#disclosure">Responsible disclosure</a></li></ul></nav><nav aria-label="Company"><h2>Company</h2><ul><li><a href="/pricing.html">Pricing</a></li><li><a href="/pricing.html#founding">Founding customer programme</a></li><li><a href="/#faq">About Elisa</a></li><li><a href="/contact.html">Download the overview</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></div><div class="site-footer__bar"><p>© 2026 Elisa. The Elisa plugin SDK is licensed under Apache-2.0.</p><nav aria-label="Legal" class="site-footer__legal"><ul><li><a href="/legal-notice.html">Legal notice</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/privacy.html#cookies">Cookies</a></li></ul></nav><div class="site-footer__tools"><div class="langswitch" data-cms-langswitch="footer"></div><button class="icon-btn theme-toggle" type="button" data-theme-toggle="true" aria-label="Switch between light and dark theme" title="Switch between light and dark theme" aria-pressed="false"><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button></div></div></div></footer></body></html>

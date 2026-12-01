@@ -22,6 +22,12 @@
 - [Pricing](https://www.elisa-agent.com/pricing.html): prices per user, offers and who runs what
 - [Contact](https://www.elisa-agent.com/contact.html)
 
+## Documentation (English)
+
+- [Documentation](https://www.elisa-agent.com/docs/): getting started, features, the governance repository and its policies, every environment variable
+- [Environment variables](https://www.elisa-agent.com/docs/environment-variables.html)
+- [Governance repository](https://www.elisa-agent.com/docs/governance-repository.html)
+
 ## Pages (français)
 
 - [Accueil](https://www.elisa-agent.com/fr/)
