@@ -74,6 +74,11 @@
 <td>A personal API token</td>
 <td>Declared by an administrator, see below</td>
 </tr>
+<tr>
+<td>Google Cloud (BigQuery and other Google APIs)</td>
+<td>The JSON key of a service account, chosen as a file</td>
+<td>The rights granted to that service account</td>
+</tr>
 </tbody></table>
 <h3 id="how-the-protection-works"><a class="anchor" href="#how-the-protection-works" aria-hidden="true" tabindex="-1">#</a>How the protection works</h3>
 <ul>
@@ -84,6 +89,7 @@
 </ul>
 <h3 id="personal-api-tokens"><a class="anchor" href="#personal-api-tokens" aria-hidden="true" tabindex="-1">#</a>Personal API tokens</h3>
 <p>For services such as GitLab, a personal token works differently: the skill keeps a shared organisation token as its default, and a person may connect their own token to use their own identity and rights at that service. Their token wins for their own runs; everyone who connected nothing keeps the default, and nothing is refused. A personal token grants no extra rights inside Elisa: roles and approval rules still decide what a skill may do.</p>
+<p>A Google Cloud service-account key works the same way. The person chooses the key file in <strong>Settings → Connections</strong>; Elisa checks it with Google and shows the service account it belongs to. An administrator can accept only the keys of chosen Google Cloud projects. A skill may rely on personal keys alone, with no shared key: someone who connected none is told how to add one.</p>
 <h2 id="connecting-an-account-in-the-webui"><a class="anchor" href="#connecting-an-account-in-the-webui" aria-hidden="true" tabindex="-1">#</a>Connecting an account in the WebUI</h2>
 <ol>
 <li>Open <strong>Settings → Connections</strong>. Each service the deployment offers is listed with a <strong>Connect</strong> button.</li>
