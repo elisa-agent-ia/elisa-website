@@ -102,6 +102,11 @@
 <td><code>true</code></td>
 <td>Elisa notes improvements while it works (a failing script, a description that routes poorly, an outdated note) and lists them after its answer to people who may propose.</td>
 </tr>
+<tr>
+<td><code>auto_submit</code></td>
+<td><code>false</code></td>
+<td>Elisa opens the merge request for those improvements by itself, in the background, without asking: the conversation stays free and only shows that the merge request is being written, then its link. Your reviewers still decide, and the description says it was opened automatically. An approval rule that names the propose tool turns it off.</td>
+</tr>
 </tbody></table>
 <h2 id="example"><a class="anchor" href="#example" aria-hidden="true" tabindex="-1">#</a>Example</h2>
 <pre><code class="language-yaml">org:
@@ -125,6 +130,7 @@ proposals:
   notify: { slack: "#elisa-mr" }
   confirm: tainted
   suggest: true
+  auto_submit: false
 </code></pre>
 <h2 id="overrides-from-the-environment"><a class="anchor" href="#overrides-from-the-environment" aria-hidden="true" tabindex="-1">#</a>Overrides from the environment</h2>
 <p>A deployment can override some keys for one environment, a staging or trial deployment for example, without touching the repository. An environment value wins over the file; an unset variable keeps the file's value. Each override is logged at startup and recorded as a <code>config.overridden</code> event.</p>

@@ -106,7 +106,8 @@ README.md                     a guide for the team that owns the repository
 <li>with a description that names the person it was proposed for.</li>
 </ul>
 <p>Elisa proposes changes to <code>skills/</code>, <code>agents/</code>, <code>knowledge/</code> and <code>policies/</code> only; <code>elisa.yaml</code> and CI files are changed by hand. Only a person with the <code>platform-admin</code> role can propose a change under <code>policies/</code>.</p>
-<p>With <code>proposals.suggest</code>, Elisa also notes improvements while it works (a script that failed, a description that routed poorly, a note that a live check contradicts) and lists them after its answer. The person dismisses them or asks Elisa to open the merge request. Nothing is merged without your review.</p>
+<p>With <code>proposals.suggest</code>, Elisa also notes improvements while it works (a script that failed, a description that routed poorly, a note that a live check contradicts) and lists them after its answer. The person dismisses them or asks Elisa to open the merge request. With <code>proposals.auto_submit</code>, Elisa opens it by itself in the background and the conversation only shows a banner with the link.</p>
+<p>Everything one conversation changes goes into a single merge request: a later fix from the same conversation is added to it as a new commit while it is open, so reviewers read one merge request per conversation. Nothing is merged without your review.</p>
 <h2 id="running-the-checker-locally"><a class="anchor" href="#running-the-checker-locally" aria-hidden="true" tabindex="-1">#</a>Running the checker locally</h2>
 <p>The checker ships in the Elisa gateway image, so you need nothing else installed:</p>
 <pre><code class="language-bash">docker run --rm -v "$PWD:/repo" -w /repo ghcr.io/elisa-agent-ia/elisa-gateway:X.Y.Z repo lint .
