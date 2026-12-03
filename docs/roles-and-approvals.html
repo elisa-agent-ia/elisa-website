@@ -126,6 +126,8 @@
 </tr>
 </tbody></table>
 <p>A <code>named</code> approval is never decided by the person who requested it, unless the rule explicitly allows it: production changes and payments get a second pair of eyes. Approvers see the values the decision applies to. A rule can be narrowed to some skills, and a rule on a class also covers the classes that imply it. Approvals appear in each approver's approvals inbox in the WebUI, and can also be decided from Slack when the deployment configures it. Every request and decision is recorded in the <a href="/docs/audit-and-usage.html">audit trail</a>.</p>
+<h3 id="scheduled-jobs"><a class="anchor" href="#scheduled-jobs" aria-hidden="true" tabindex="-1">#</a>Scheduled jobs</h3>
+<p>A scheduled job runs while nobody watches, so an approval would stop it at every run. Whoever decides an approval a job's run asks can approve it <strong>for every run</strong> of that job: later runs asking the same kind of approval for the same skill go ahead without waiting. These approvals are listed on the job with who gave them, anyone who manages the job can withdraw them, and they are cleared as soon as the job's prompt, schedule, agent, model or owner changes. Each use is recorded in the audit trail, and the person the job runs as still needs the grants at each run.</p>
 <p>The repository checker warns when a skill uses a high-risk class that no approval rule covers. Every key of an approval rule is described in <a href="/docs/policy-approvals.html">Approvals policy</a>.</p>
 <h2 id="a-realistic-roles-yaml"><a class="anchor" href="#a-realistic-roles-yaml" aria-hidden="true" tabindex="-1">#</a>A realistic roles.yaml</h2>
 <pre><code class="language-yaml">roles:
