@@ -121,6 +121,13 @@
 
   </url>
   <url>
+    <loc>https://www.elisa-agent.com/docs/interface-tour.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/interface-tour.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/interface-tour.html"/>
+
+  </url>
+  <url>
     <loc>https://www.elisa-agent.com/docs/instructions-and-agents.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/instructions-and-agents.html"/>
@@ -244,6 +251,13 @@
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/document-library.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/document-library.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/docs/desktop-and-chrome.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/desktop-and-chrome.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/docs/desktop-and-chrome.html"/>
 
   </url>
   <url>
