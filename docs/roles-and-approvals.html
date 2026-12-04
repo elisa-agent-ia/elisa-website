@@ -12,6 +12,7 @@
 </ul>
 <p>Day-to-day changes happen in your identity provider, not in Elisa. A new hire who joins the right group gets the right role; someone who changes team gets the new role; someone who leaves loses access. Roles are recomputed on every request from the person's groups against the current <code>roles.yaml</code>. With a directory connector, Elisa also syncs groups on a schedule and disables people the directory reports as gone, so a departure takes effect without waiting for a sign-in.</p>
 <p>A short <code>users</code> list can grant roles to one person directly, for exceptions such as an external auditor. Keep it short; groups are easier to review.</p>
+<p>A person no mapping matches signs in with no grant: they can open Elisa but use nothing. To keep them out entirely, set <a href="/docs/env-sign-in.html#elisa_auth__require_role">ELISA_AUTH__REQUIRE_ROLE</a> to <code>true</code>: they cannot sign in (no account is created, so no licence seat is used), and someone whose role is removed loses their browser session, tokens and chat channels at once. Bootstrap administrators always pass.</p>
 <h2 id="what-a-role-grants"><a class="anchor" href="#what-a-role-grants" aria-hidden="true" tabindex="-1">#</a>What a role grants</h2>
 <p>A person's permissions are the union of their roles. A role grants entries in several dimensions, with glob patterns allowed:</p>
 <table>
@@ -155,6 +156,7 @@ users:
 <ul>
 <li><a href="/docs/env-sign-in.html#elisa_auth__connectors"><code>ELISA_AUTH__CONNECTORS</code></a>: the sign-in connectors that mappings refer to.</li>
 <li><a href="/docs/env-sign-in.html#elisa_auth__max_stale_login"><code>ELISA_AUTH__MAX_STALE_LOGIN</code></a>: how old a sign-in a token, chat account or resumed run may rely on.</li>
+<li><a href="/docs/env-sign-in.html#elisa_auth__require_role"><code>ELISA_AUTH__REQUIRE_ROLE</code></a>: refuse Elisa to anyone with no role.</li>
 <li><a href="/docs/env-sign-in.html#elisa_directory__connectors"><code>ELISA_DIRECTORY__CONNECTORS</code></a>, <a href="/docs/env-sign-in.html#elisa_directory__groups"><code>ELISA_DIRECTORY__GROUPS</code></a> and <a href="/docs/env-sign-in.html#elisa_directory__sync_interval"><code>ELISA_DIRECTORY__SYNC_INTERVAL</code></a>: groups the tokens leave out, and departures.</li>
 <li><a href="/docs/env-essentials.html#elisa_bootstrap_admins"><code>ELISA_BOOTSTRAP_ADMINS</code></a> and <a href="/docs/env-essentials.html#elisa_bootstrap_emergency"><code>ELISA_BOOTSTRAP_EMERGENCY</code></a>: the first administrators.</li>
 </ul>
