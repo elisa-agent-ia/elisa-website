@@ -63,6 +63,10 @@ if (form) {
         locale: form.dataset.lang,
         created_at: serverTimestamp(),
       });
+      // Tag Manager's generate_lead: only once Firebase has the message, so a
+      // failed send never counts as a lead. Read before form.reset() clears it.
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: "contact_submit", job_role: String(data.get("job_role") || "") });
       form.reset();
       status.textContent = SENT;
       status.className = "form-status ok";
