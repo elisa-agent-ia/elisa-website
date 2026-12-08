@@ -2,6 +2,70 @@
 <?xml-stylesheet type="text/xsl" href="https://www.elisa-agent.com/sitemaps/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/shadow-ai-reprendre-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/securiser-agent-ia-huit-controles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/ai-act-2026-ce-qui-s-applique.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/facture-electronique-agent-ia-factur-x.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/recherche-documentaire-ia-source-citee.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/anonymiser-donnees-avant-modele-ia-rgpd.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/orchestrateur-agents-ia-definition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html"/>
+
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/charte-usage-ia-entreprise-modele.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html"/>
+
+  </url>
+  <url>
     <loc>https://www.elisa-agent.com/docs/skills.html</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/docs/skills.html"/>
@@ -413,6 +477,62 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/pourquoi-elisa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/why-elisa.html"/>
 
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/shadow-ai-reprendre-la-main.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/shadow-ai-reprendre-la-main.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/securiser-agent-ia-huit-controles.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/securiser-agent-ia-huit-controles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/ai-act-2026-ce-qui-s-applique.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/ai-act-2026-ce-qui-s-applique.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/facture-electronique-agent-ia-factur-x.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/facture-electronique-agent-ia-factur-x.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/recherche-documentaire-ia-source-citee.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/recherche-documentaire-ia-source-citee.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/anonymiser-donnees-avant-modele-ia-rgpd.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/anonymiser-donnees-avant-modele-ia-rgpd.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/orchestrateur-agents-ia-definition.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/orchestrateur-agents-ia-definition.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html"/>
+  </url>
+  <url>
+    <loc>https://www.elisa-agent.com/fr/blog/charte-usage-ia-entreprise-modele.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.elisa-agent.com/fr/blog/charte-usage-ia-entreprise-modele.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html"/>
   </url>
   <url>
     <loc>https://www.elisa-agent.com/fr/assistance-ios.html</loc>

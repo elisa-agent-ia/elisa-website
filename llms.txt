@@ -28,6 +28,18 @@
 - [Environment variables](https://www.elisa-agent.com/docs/environment-variables.html)
 - [Governance repository](https://www.elisa-agent.com/docs/governance-repository.html)
 
+## Blog (English)
+
+- [Blog](https://www.elisa-agent.com/blog/): guides and analysis on AI at work for IT, security and business leaders
+- [Shadow AI: take back control without banning AI](https://www.elisa-agent.com/blog/shadow-ai-take-back-control.html): Nearly half of workplace AI use runs through personal accounts. Why bans fail, and five steps to bring AI back under your rules without slowing your teams down.
+- [One request, eight controls: securing an AI agent that takes action](https://www.elisa-agent.com/blog/secure-ai-agent-eight-controls.html): Securing an AI agent that acts: one €18,400 payment request followed through eight controls outside the model, and what OWASP's 2026 Top 10 changes for you.
+- [The AI Act in 2026: what already applies and what the Digital Omnibus postponed](https://www.elisa-agent.com/blog/ai-act-2026-what-applies.html): The AI Act in 2026 for companies that use AI: what already applies, what the Digital Omnibus postponed to 2027 and 2028, and a checklist for deployers.
+- [E-invoicing in France: letting an AI agent read Factur-X and UBL](https://www.elisa-agent.com/blog/e-invoicing-france-ai-agent.html): E-invoicing in France: since September 2026 invoices arrive as UBL, CII or Factur-X data. What changes for finance, and how an AI agent reads the exact figures.
+- [Finding a document by what it says: AI document search with cited sources](https://www.elisa-agent.com/blog/ai-document-search-cited-sources.html): AI document search should find a file by what it says, quote the passage and link to the source, while each person sees only what their role allows. A guide.
+- [Anonymize before the model: pseudonymization, GDPR and generative AI](https://www.elisa-agent.com/blog/anonymize-data-before-ai-model-gdpr.html): Anonymize data before an AI model? Under the GDPR, placeholders are pseudonymization: still personal data. Where it helps, and what it does not replace.
+- [What is an AI agent orchestrator, and how is it different from an assistant?](https://www.elisa-agent.com/blog/what-is-an-ai-agent-orchestrator.html): What an AI agent orchestrator is, how it differs from an AI assistant and a single agent, why the value sits there rather than in the model, and what to check.
+- [AI acceptable use policy: a free template and what it must cover](https://www.elisa-agent.com/blog/ai-acceptable-use-policy-template.html): A free AI acceptable use policy template to copy and adapt: approved tools, data classes, human approval, training, incidents. And how to roll it out.
+
 ## Pages (français)
 
 - [Accueil](https://www.elisa-agent.com/fr/)
@@ -38,3 +50,15 @@
 - [Pourquoi Elisa](https://www.elisa-agent.com/fr/pourquoi-elisa.html)
 - [Tarifs](https://www.elisa-agent.com/fr/tarifs.html)
 - [Contact](https://www.elisa-agent.com/fr/contact.html)
+
+## Blog (français)
+
+- [Blog](https://www.elisa-agent.com/fr/blog/) : guides et décryptages sur l'IA au travail
+- [Shadow AI : reprendre la main sans interdire l'IA](https://www.elisa-agent.com/fr/blog/shadow-ai-reprendre-la-main.html) : Près d'un salarié sur deux utilise l'IA avec un compte personnel. Pourquoi l'interdiction échoue, et cinq étapes pour reprendre la main sans freiner vos équipes.
+- [Une demande, 8 contrôles : sécuriser un agent IA qui agit vraiment](https://www.elisa-agent.com/fr/blog/securiser-agent-ia-huit-controles.html) : Sécuriser un agent IA qui agit : une demande de paiement de 18 400 € suivie à travers huit contrôles hors du modèle, et ce que change l'OWASP Top 10 2026.
+- [AI Act en 2026 : ce qui s'applique déjà, ce que le Digital Omnibus a reporté](https://www.elisa-agent.com/fr/blog/ai-act-2026-ce-qui-s-applique.html) : L'AI Act en 2026 pour les entreprises qui utilisent l'IA : ce qui s'applique déjà, ce que le Digital Omnibus a reporté à 2027 et 2028, et une liste de contrôle.
+- [Facture électronique : faire lire Factur-X et UBL par un agent IA](https://www.elisa-agent.com/fr/blog/facture-electronique-agent-ia-factur-x.html) : Facture électronique : depuis septembre 2026, les factures arrivent en UBL, CII ou Factur-X. Ce qui change en finance, et comment un agent IA lit les montants.
+- [Retrouver un document par ce qu'il dit : la recherche documentaire avec l'IA](https://www.elisa-agent.com/fr/blog/recherche-documentaire-ia-source-citee.html) : La recherche documentaire avec l'IA doit retrouver un fichier par son contenu, citer le passage et donner le lien, en respectant les droits de chacun. Le guide.
+- [Anonymiser avant le modèle : pseudonymisation, RGPD et IA générative](https://www.elisa-agent.com/fr/blog/anonymiser-donnees-avant-modele-ia-rgpd.html) : Anonymiser les données avant un modèle d'IA ? Au sens du RGPD, les jetons relèvent de la pseudonymisation. Ce qu'elle apporte, et ce qu'elle ne remplace pas.
+- [Orchestrateur d'agents IA : définition, et ce qui le distingue d'un assistant](https://www.elisa-agent.com/fr/blog/orchestrateur-agents-ia-definition.html) : Ce qu'est un orchestrateur d'agents IA, en quoi il diffère d'un assistant et d'un agent, pourquoi la valeur s'y joue plutôt que dans le modèle, quoi vérifier.
+- [Charte d'usage de l'IA en entreprise : modèle gratuit et points clés](https://www.elisa-agent.com/fr/blog/charte-usage-ia-entreprise-modele.html) : Un modèle gratuit de charte IA en entreprise à copier : outils autorisés, données, validation humaine, formation, incidents. Et comment la déployer.
