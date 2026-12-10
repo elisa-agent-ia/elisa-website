@@ -372,6 +372,101 @@
     if (el && el.tagName === "DETAILS") el.open = true;
   }
 
+  // Campaign tracking (progressive enhancement, no cookie of its own).
+  // 1. The utm_* of the landing URL are kept in sessionStorage for the visit.
+  // 2. They are added to Calendly links, so a booking says which ad it came from.
+  // 3. Clicks on calls to action push "cta_click" to the dataLayer (GTM → GA4),
+  //    to see where visitors stop between the landing page and the booking.
+  var UTM_KEY = "elisa-utm";
+  var UTM_FIELDS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+
+  function readUtm() {
+    try {
+      var raw = sessionStorage.getItem(UTM_KEY);
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function captureUtm() {
+    var params;
+    try {
+      params = new URLSearchParams(window.location.search);
+    } catch (e) {
+      return readUtm();
+    }
+    var found = null;
+    for (var i = 0; i < UTM_FIELDS.length; i++) {
+      var v = params.get(UTM_FIELDS[i]);
+      if (v) {
+        found = found || {};
+        found[UTM_FIELDS[i]] = v.slice(0, 100);
+      }
+    }
+    if (!found) return readUtm();
+    found.landing_page = window.location.pathname;
+    try {
+      sessionStorage.setItem(UTM_KEY, JSON.stringify(found));
+    } catch (e) {}
+    return found;
+  }
+
+  function isCalendly(a) {
+    return /(^|\.)calendly\.com$/i.test(a.hostname || "");
+  }
+
+  function tagCalendlyLinks(utm) {
+    if (!utm) return;
+    var links = document.querySelectorAll('a[href*="calendly.com"]');
+    for (var i = 0; i < links.length; i++) {
+      try {
+        var url = new URL(links[i].href);
+        for (var j = 0; j < UTM_FIELDS.length; j++) {
+          var k = UTM_FIELDS[j];
+          if (utm[k] && !url.searchParams.has(k)) url.searchParams.set(k, utm[k]);
+        }
+        links[i].href = url.toString();
+      } catch (e) {}
+    }
+  }
+
+  // Pages whose links count as calls to action, in every language.
+  var CTA_PATH = /\/(fr\/)?(demo|contact|pricing|tarifs)\.html$/;
+
+  function ctaKind(a) {
+    if (isCalendly(a)) return "calendly";
+    if (a.hostname !== window.location.hostname) return null;
+    var m = CTA_PATH.exec(a.pathname || "");
+    if (m) return m[2] === "tarifs" ? "pricing" : m[2];
+    if (/(^|\s)btn(\s|$)/.test(a.className || "")) return "button";
+    return null;
+  }
+
+  function wireTracking() {
+    var utm = captureUtm();
+    tagCalendlyLinks(utm);
+    document.addEventListener(
+      "click",
+      function (e) {
+        var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+        if (!a) return;
+        var kind = ctaKind(a);
+        if (!kind) return;
+        var where = a.closest("header") ? "header" : a.closest("footer") ? "footer" : "main";
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: "cta_click",
+          cta_kind: kind,
+          cta_label: (a.textContent || "").replace(/\s+/g, " ").trim().slice(0, 80),
+          cta_location: where,
+          cta_page: window.location.pathname,
+        });
+      },
+      true
+    );
+  }
+
   function start() {
     openTarget();
     window.addEventListener("hashchange", openTarget);
@@ -383,6 +478,7 @@
     wireNav();
     wireTabs();
     wireCalc();
+    wireTracking();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

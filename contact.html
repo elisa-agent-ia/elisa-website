@@ -47,6 +47,15 @@ if (form) {
   const SENT = "Thank you — we received your message and will reply soon.";
   const ERROR = "Something went wrong. Please try again, or write to us directly.";
   const SEND = "Send";
+  // The Firestore rules allow a fixed list of fields, so the campaign that
+  // brought the visitor (utm_* kept by site.js) goes at the end of the message.
+  const withSource = (msg) => {
+    let utm = null;
+    try { utm = JSON.parse(sessionStorage.getItem("elisa-utm") || "null"); } catch (e) {}
+    if (!utm) return msg;
+    const parts = ["utm_source", "utm_medium", "utm_campaign", "utm_content"].map((k) => utm[k] || "-");
+    return msg + "\n\n[source : " + parts.join(" / ") + (utm.landing_page ? " · arrivée " + utm.landing_page : "") + "]";
+  };
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     button.disabled = true;
@@ -59,7 +68,7 @@ if (form) {
         email: String(data.get("email") || "").slice(0, 199),
         company: String(data.get("company") || "").slice(0, 199),
         job_role: String(data.get("job_role") || "").slice(0, 199),
-        message: String(data.get("message") || "").slice(0, 4999),
+        message: withSource(String(data.get("message") || "")).slice(0, 4999),
         locale: form.dataset.lang,
         created_at: serverTimestamp(),
       });
